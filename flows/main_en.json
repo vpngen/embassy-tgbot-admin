@@ -4,22 +4,17 @@
   "stages": [
     {
       "id": "welcome",
-      "message": "🌐 *VPN Generator*– to stay connected with loved ones even when everything around is being shut down.\n\nIMPORTANT: here you get an entire server. It's a valuable and limited resource, so there are simple rules:\n\n• Start sharing VPN keys within 24 hours.\n• From day 8 after registration, have at least 5 active users.\n\nOr you can get a VIP brigade with higher speed and no waiting.\n\nPress the button below ↓",
+      "message": "🌐 *Hi! This is VPN Generator.*\n\nWe help people stay connected with those they care about, even when internet access is being restricted.\n\nDue to the current blocking, we have *temporarily paused issuing new free brigades*. Right now, we need to protect access for existing brigades and manage our infrastructure carefully.\n\nBut you can still:\n\n🔄 *Restore an existing brigade* - if you still have your recovery details.\n\n😎 *Get a VIP brigade* - a good option during the current blocking. Your brigade will be protected from inactivity-based deletion, and you'll get an unlimited key and priority support.\n\nWe'll let you know as soon as free brigade registration opens again.\n\n*Choose what you need below ↓*",
       "buttons": [
         {
-          "label": "I want a brigade",
-          "action": "goto",
-          "target": "captcha"
-        },
-        {
-          "label": "Buy VIP brigade",
-          "action": "goto",
-          "target": "vip_quiz"
-        },
-        {
-          "label": "Restore my brigade",
+          "label": "Restore an existing brigade",
           "action": "goto",
           "target": "restore_start"
+        },
+        {
+          "label": "Get a VIP brigade",
+          "action": "goto",
+          "target": "vip_quiz"
         },
         {
           "label": "Ask a question",
@@ -176,11 +171,6 @@
           "target": "restore_name"
         },
         {
-          "label": "I want a brigade",
-          "action": "goto",
-          "target": "captcha"
-        },
-        {
           "label": "I want a VIP brigade",
           "action": "goto",
           "target": "welcome"
@@ -316,6 +306,22 @@
         },
         {
           "label": "Main Menu",
+          "action": "goto",
+          "target": "welcome"
+        }
+      ]
+    },
+    {
+      "id": "free_closed",
+      "message": "Due to the current blocking, we have *temporarily paused issuing new free brigades*. Right now, we need to protect access for existing brigades and manage our infrastructure carefully.\n\nBut you can still:\n\n🔄 *Restore an existing brigade* - if you still have your recovery details.\n\n😎 *Get a VIP brigade* - protection from inactivity-based deletion, an unlimited key and priority support.\n\nWe'll let you know as soon as free brigade registration opens again.",
+      "buttons": [
+        {
+          "label": "Get a VIP brigade",
+          "action": "url",
+          "target": "https://t.me/vpngeneratorbot?start=vip_quiz"
+        },
+        {
+          "label": "Main menu",
           "action": "goto",
           "target": "welcome"
         }
