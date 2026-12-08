@@ -1,0 +1,223 @@
+{
+  "id": "pro",
+  "name": "PRO Flow",
+  "stages": [
+    {
+      "id": "pro_start",
+      "message": "PRO-бригада на пробу 🚀\n\nPRO - это бригада с расширенными возможностями: платные ключи для твоих пользователей, аналитика и ачивки в ключнице.\n\n*Обычная бригада* получает PRO бесплатно на 14 дней. *VIP-бригада* становится PRO сразу - первый месяц бесплатно.\n\nЧтобы мы нашли твою бригаду, понадобятся *имя бригадира и 6 волшебных слов*. Начнём?",
+      "buttons": [
+        {
+          "label": "Начать",
+          "action": "goto",
+          "target": "pro_name"
+        },
+        {
+          "label": "Главное меню",
+          "action": "goto",
+          "target": "welcome"
+        }
+      ]
+    },
+    {
+      "id": "pro_name",
+      "message": "Напиши имя бригадира - прилагательное и фамилию лауреата.\nНапример: «Веселый Эйнштейн» или «Потрясающая Кюри» ✍️",
+      "buttons": [
+        {
+          "label": "Назад",
+          "action": "goto",
+          "target": "pro_start"
+        },
+        {
+          "label": "Главное меню",
+          "action": "goto",
+          "target": "welcome"
+        }
+      ],
+      "input": "text",
+      "on_success": "pro_words",
+      "on_failure": "pro_name_fail"
+    },
+    {
+      "id": "pro_name_fail",
+      "message": "Кажется, это не имя бригадира 🤔\n\nПопробуй ещё раз: *введи прилагательное и фамилию лауреата.*\nНапример: «Веселый Эйнштейн» или «Потрясающая Кюри».",
+      "buttons": [
+        {
+          "label": "Главное меню",
+          "action": "goto",
+          "target": "welcome"
+        }
+      ],
+      "input": "text",
+      "on_success": "pro_words",
+      "on_failure": "pro_name_fail"
+    },
+    {
+      "id": "pro_words",
+      "message": "Супер! А теперь назови, пожалуйста, 6 волшебных слов ✨",
+      "buttons": [
+        {
+          "label": "Назад",
+          "action": "goto",
+          "target": "pro_name"
+        },
+        {
+          "label": "Главное меню",
+          "action": "goto",
+          "target": "welcome"
+        }
+      ],
+      "input": "text",
+      "on_failure": "pro_words_fail"
+    },
+    {
+      "id": "pro_words_fail",
+      "message": "Сим-сим не открылся 🙈 Кажется, с именем или волшебными словами что-то не так.\n\nПроверь еще раз: имя состоит из *прилагательного и фамилии лауреата* - например, «Веселый Эйнштейн» или «Потрясающая Кюри». Все 6 слов нужно ввести *ровно в той последовательности, в которой мы тебе их выдали.*",
+      "buttons": [
+        {
+          "label": "Попробовать ещё раз",
+          "action": "goto",
+          "target": "pro_name"
+        },
+        {
+          "label": "Главное меню",
+          "action": "goto",
+          "target": "welcome"
+        },
+        {
+          "label": "Задать вопрос",
+          "action": "url",
+          "target": "{{support_url}}"
+        }
+      ]
+    },
+    {
+      "id": "pro_identify_locked",
+      "message": "Извини, ты уже ошибся при вводе имени и 6 слов, поэтому нужно подождать {{hours}} ч., прежде чем попробовать снова ⏳",
+      "buttons": [
+        {
+          "label": "Главное меню",
+          "action": "goto",
+          "target": "welcome"
+        },
+        {
+          "label": "Задать вопрос",
+          "action": "url",
+          "target": "{{support_url}}"
+        }
+      ]
+    },
+    {
+      "id": "pro_trial_started",
+      "message": "Готово! Твоя бригада теперь PRO 🚀\n\nПробный период - {{days}} дней, до {{until}}. Загляни в ключницу: там уже новый интерфейс, аналитика и первые ачивки 😎\n\nЗа пару дней до конца пробного периода мы напомним, как остаться в PRO.",
+      "buttons": [
+        {
+          "label": "Главное меню",
+          "action": "goto",
+          "target": "welcome"
+        },
+        {
+          "label": "Задать вопрос",
+          "action": "url",
+          "target": "{{support_url}}"
+        }
+      ]
+    },
+    {
+      "id": "pro_paid_started",
+      "message": "Твоя VIP-бригада стала PRO 🚀\n\nПервый месяц - бесплатно, до {{until}}. Дальше PRO продолжится по подписке, счёт придёт сюда, в бот, ближе к дате.\n\nЗагляни в ключницу: там уже новый интерфейс, аналитика и ачивки 😎",
+      "buttons": [
+        {
+          "label": "Главное меню",
+          "action": "goto",
+          "target": "welcome"
+        },
+        {
+          "label": "Задать вопрос",
+          "action": "url",
+          "target": "{{support_url}}"
+        }
+      ]
+    },
+    {
+      "id": "pro_already_active",
+      "message": "Твоя бригада уже PRO 😎 - до {{until}}.\n\nЕсли ты считаешь, что произошла ошибка, напиши в поддержку.",
+      "buttons": [
+        {
+          "label": "Главное меню",
+          "action": "goto",
+          "target": "welcome"
+        },
+        {
+          "label": "Напишу в поддержку",
+          "action": "url",
+          "target": "{{support_url}}"
+        }
+      ]
+    },
+    {
+      "id": "pro_trial_used",
+      "message": "Пробный период для этой бригады уже был 🙈 Второй раз мы его выдать не можем.\n\nХочешь PRO насовсем? Напиши в поддержку - подключим.",
+      "buttons": [
+        {
+          "label": "Напишу в поддержку",
+          "action": "url",
+          "target": "{{support_url}}"
+        },
+        {
+          "label": "Главное меню",
+          "action": "goto",
+          "target": "welcome"
+        }
+      ]
+    },
+    {
+      "id": "pro_trial_other_active",
+      "message": "У тебя уже идёт пробный PRO в другой бригаде - до {{until}} ⏳\n\nВторой пробный период можно взять, когда закончится первый.",
+      "buttons": [
+        {
+          "label": "Главное меню",
+          "action": "goto",
+          "target": "welcome"
+        },
+        {
+          "label": "Задать вопрос",
+          "action": "url",
+          "target": "{{support_url}}"
+        }
+      ]
+    },
+    {
+      "id": "pro_brigade_deleted",
+      "message": "Эта бригада удалена 🙈 Сначала восстанови её, а потом возвращайся за PRO.",
+      "buttons": [
+        {
+          "label": "Восстановить бригаду",
+          "action": "goto",
+          "target": "restore_start"
+        },
+        {
+          "label": "Главное меню",
+          "action": "goto",
+          "target": "welcome"
+        }
+      ]
+    },
+    {
+      "id": "pro_closed",
+      "message": "Сейчас мы временно не выдаём PRO на пробу - свободных мест нет. Загляни чуть позже 🙏",
+      "buttons": [
+        {
+          "label": "Главное меню",
+          "action": "goto",
+          "target": "welcome"
+        },
+        {
+          "label": "Задать вопрос",
+          "action": "url",
+          "target": "{{support_url}}"
+        }
+      ]
+    }
+  ],
+  "updated_at": "2026-12-08T00:00:00Z"
+}

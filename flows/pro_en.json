@@ -1,0 +1,223 @@
+{
+  "id": "pro",
+  "name": "PRO Flow",
+  "stages": [
+    {
+      "id": "pro_start",
+      "message": "Try a PRO brigade 🚀\n\nPRO is a brigade with extra powers: paid keys for your users, analytics and achievements in the key manager.\n\n*A regular brigade* gets PRO free for 14 days. *A VIP brigade* becomes PRO right away - the first month is free.\n\nTo find your brigade we need *the brigadier's name and the 6 magic words*. Shall we start?",
+      "buttons": [
+        {
+          "label": "Start",
+          "action": "goto",
+          "target": "pro_name"
+        },
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        }
+      ]
+    },
+    {
+      "id": "pro_name",
+      "message": "Enter the brigadier's name - an adjective followed by the laureate's last name.\nFor example: \"Веселый Эйнштейн\" or \"Потрясающая Кюри\" ✍️",
+      "buttons": [
+        {
+          "label": "Go back",
+          "action": "goto",
+          "target": "pro_start"
+        },
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        }
+      ],
+      "input": "text",
+      "on_success": "pro_words",
+      "on_failure": "pro_name_fail"
+    },
+    {
+      "id": "pro_name_fail",
+      "message": "That doesn't look like a brigadier's name 🤔\n\nTry again: *enter an adjective and the laureate's last name.*\nFor example: \"Веселый Эйнштейн\" or \"Потрясающая Кюри\".",
+      "buttons": [
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        }
+      ],
+      "input": "text",
+      "on_success": "pro_words",
+      "on_failure": "pro_name_fail"
+    },
+    {
+      "id": "pro_words",
+      "message": "Great! Now please enter the 6 magic words ✨",
+      "buttons": [
+        {
+          "label": "Go back",
+          "action": "goto",
+          "target": "pro_name"
+        },
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        }
+      ],
+      "input": "text",
+      "on_failure": "pro_words_fail"
+    },
+    {
+      "id": "pro_words_fail",
+      "message": "Open sesame didn't work 🙈 Something's wrong with the name or the words.\n\nCheck again: the name consists of *an adjective and a laureate's surname* - for example \"Веселый Эйнштейн\" or \"Потрясающая Кюри\". The six words must be in *exactly the same order we gave them to you.*",
+      "buttons": [
+        {
+          "label": "Try again",
+          "action": "goto",
+          "target": "pro_name"
+        },
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        },
+        {
+          "label": "Ask a question",
+          "action": "url",
+          "target": "{{support_url}}"
+        }
+      ]
+    },
+    {
+      "id": "pro_identify_locked",
+      "message": "Sorry, you've already entered the name and 6 words incorrectly, so you'll need to wait {{hours}} hours before trying again ⏳",
+      "buttons": [
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        },
+        {
+          "label": "Ask a question",
+          "action": "url",
+          "target": "{{support_url}}"
+        }
+      ]
+    },
+    {
+      "id": "pro_trial_started",
+      "message": "Done! Your brigade is PRO now 🚀\n\nThe trial lasts {{days}} days, until {{until}}. Open the key manager: the new interface, analytics and the first achievements are already there 😎\n\nA couple of days before the trial ends we'll remind you how to stay PRO.",
+      "buttons": [
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        },
+        {
+          "label": "Ask a question",
+          "action": "url",
+          "target": "{{support_url}}"
+        }
+      ]
+    },
+    {
+      "id": "pro_paid_started",
+      "message": "Your VIP brigade is PRO now 🚀\n\nThe first month is free, until {{until}}. After that PRO continues as a subscription; the invoice will arrive here, in the bot, closer to the date.\n\nOpen the key manager: the new interface, analytics and achievements are already there 😎",
+      "buttons": [
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        },
+        {
+          "label": "Ask a question",
+          "action": "url",
+          "target": "{{support_url}}"
+        }
+      ]
+    },
+    {
+      "id": "pro_already_active",
+      "message": "Your brigade is PRO already 😎 - until {{until}}.\n\nIf you think this is a mistake, write to support.",
+      "buttons": [
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        },
+        {
+          "label": "Write to support",
+          "action": "url",
+          "target": "{{support_url}}"
+        }
+      ]
+    },
+    {
+      "id": "pro_trial_used",
+      "message": "This brigade has already had its trial 🙈 We can't give it a second one.\n\nWant PRO for good? Write to support and we'll set it up.",
+      "buttons": [
+        {
+          "label": "Write to support",
+          "action": "url",
+          "target": "{{support_url}}"
+        },
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        }
+      ]
+    },
+    {
+      "id": "pro_trial_other_active",
+      "message": "You already have a PRO trial running on another brigade - until {{until}} ⏳\n\nYou can take a second trial once the first one ends.",
+      "buttons": [
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        },
+        {
+          "label": "Ask a question",
+          "action": "url",
+          "target": "{{support_url}}"
+        }
+      ]
+    },
+    {
+      "id": "pro_brigade_deleted",
+      "message": "This brigade has been deleted 🙈 Restore it first, then come back for PRO.",
+      "buttons": [
+        {
+          "label": "Restore the brigade",
+          "action": "goto",
+          "target": "restore_start"
+        },
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        }
+      ]
+    },
+    {
+      "id": "pro_closed",
+      "message": "PRO trials are paused for now - we're out of free slots. Please check back a little later 🙏",
+      "buttons": [
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        },
+        {
+          "label": "Ask a question",
+          "action": "url",
+          "target": "{{support_url}}"
+        }
+      ]
+    }
+  ],
+  "updated_at": "2026-12-08T00:00:00Z"
+}
