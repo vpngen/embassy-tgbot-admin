@@ -9,12 +9,12 @@
         {
           "label": "Monthly",
           "action": "url",
-          "target": "https://t.me/tribute/app?startapp=sEtM"
+          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=2fe7f898-5b23-474d-b116-7549476df2b0&telegram_user_id={{telegram_id}}"
         },
         {
           "label": "Yearly",
           "action": "url",
-          "target": "https://t.me/tribute/app?startapp=sEtO"
+          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=10da5ca0-1527-4c99-80db-44c4aa215966&telegram_user_id={{telegram_id}}"
         },
         {
           "label": "Go back",
@@ -217,5 +217,5 @@
       ]
     }
   ],
-  "updated_at": "2026-07-15T15:56:22.087613402Z"
+  "updated_at": "2026-12-17T16:30:00Z"
 }
