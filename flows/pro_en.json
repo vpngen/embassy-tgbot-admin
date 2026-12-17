@@ -108,23 +108,23 @@
     },
     {
       "id": "pro_trial_started",
-      "message": "Done! Your brigade is PRO now 🚀\n\nThe trial lasts {{days}} days, until {{until}}. Open the key manager: the new interface, analytics and the first achievements are already there 😎\n\nA couple of days before the trial ends we'll remind you how to stay PRO.",
+      "message": "🐗 Well, look at you! You're a PRO brigade leader now! The Boar approves 😎\n\nFor the next {{days}} days, you've got access to all the features:\n— Create and sell paid keys\n— Brigade analytics\n— Tracking income and expenses\n— Tips from the Boar\n\nPRO already includes three Unlim keys, and extra keys are free during the PRO trial.\n\nTo help you get settled in, we'll send you handy tips over the next two weeks: how to use Key Desk, find your first customers, and make your PRO subscription pay for itself.\n\nReady? Let's roll!",
       "buttons": [
+        {
+          "label": "Check out Key Desk",
+          "action": "url",
+          "target": "https://vpn.works"
+        },
         {
           "label": "Main menu",
           "action": "goto",
           "target": "welcome"
-        },
-        {
-          "label": "Ask a question",
-          "action": "url",
-          "target": "{{support_url}}"
         }
       ]
     },
     {
       "id": "pro_paid_started",
-      "message": "Your VIP brigade is PRO now 🚀\n\nThe first month is free, until {{until}}. After that PRO continues as a subscription; the invoice will arrive here, in the bot, closer to the date.\n\nOpen the key manager: the new interface, analytics and achievements are already there 😎",
+      "message": "Your VIP brigade is PRO now 🚀\n\nPRO starts today. The first invoice arrives here, in the bot, in a month: nothing to pay until {{until}}. The card to pay with comes in a separate message.\n\nOpen the key manager: the new interface, analytics and achievements are already there 😎",
       "buttons": [
         {
           "label": "Main menu",
@@ -217,7 +217,214 @@
           "target": "{{support_url}}"
         }
       ]
+    },
+    {
+      "id": "push_pro_guide",
+      "message": "📚 Your PRO cheat sheet\n\nWe've packed all the good stuff into one guide: how to use Key Desk, find customers, set your prices, and make PRO pay for itself.\n\nWe've also included ready-to-send messages for your users and the Boar's plan for your first 14 days.\n\nSave the guide — it'll come in handy :)",
+      "buttons": [
+        {
+          "label": "Read the guide",
+          "action": "url",
+          "target": "https://vpngen.atlassian.net/wiki/spaces/VG/pages/1372815361/Generator+PRO+14"
+        },
+        {
+          "label": "Close",
+          "action": "call",
+          "target": "close"
+        }
+      ]
+    },
+    {
+      "id": "push_pro_card",
+      "message": "💳 Your card for paying PRO\n\nWe've issued you a virtual Generator Card. The first PRO invoice arrives here in a month, and you pay it with this card.\n\nOnly you can top the card up, via the link below. Keep it: the link is single-use and issued to you alone.",
+      "buttons": [
+        {
+          "label": "Get the card",
+          "action": "url",
+          "target": "{{card_url}}"
+        },
+        {
+          "label": "Close",
+          "action": "call",
+          "target": "close"
+        }
+      ]
+    },
+    {
+      "id": "push_pro_trial_day1",
+      "message": "👀 What's new in your Key Desk?\n\nTime to look around! Explore the key types, try the new filters, and check out your brigade's analytics.\n\nNot sure about something? You'll find tips in the guide. And if you're already in Key Desk, you can always restart the onboarding tour!\n\nThe Boar's already there :)",
+      "buttons": [
+        {
+          "label": "Open Key Desk",
+          "action": "url",
+          "target": "https://vpn.works"
+        },
+        {
+          "label": "Close",
+          "action": "call",
+          "target": "close"
+        }
+      ]
+    },
+    {
+      "id": "push_pro_trial_day3",
+      "message": "🔑 Three Unlim keys are already yours!\n\nDuring the PRO trial, you can issue extra Basic and Unlim keys for free. Make the most of it — hand them out to friends, family, and members of your brigade for a test drive.\n\nLet them try the VPN and see how it works for them, then decide if they'd like to keep using paid keys. There you go — your first potential customers :)\n\nWe've covered how to set a price and make your first sale in the PRO guide.",
+      "buttons": [
+        {
+          "label": "Check out the guide",
+          "action": "url",
+          "target": "https://vpngen.atlassian.net/wiki/spaces/VG/pages/1372815361/Generator+PRO+14"
+        },
+        {
+          "label": "Close",
+          "action": "call",
+          "target": "close"
+        }
+      ]
+    },
+    {
+      "id": "push_pro_trial_day5",
+      "message": "🐗 Let's get down to business!\n\nAlready handed out some keys to try? Ask your users how they're liking the paid VPN and whether they'd like to keep using it.\n\nTime to settle on a price and make your first sale. The Boar's put together pricing examples and ready-to-send messages for customers.\n\nGo for it :)",
+      "buttons": [
+        {
+          "label": "How to set your price",
+          "action": "url",
+          "target": "https://vpngen.atlassian.net/wiki/spaces/VG/pages/1372815361/Generator+PRO+14"
+        },
+        {
+          "label": "Close",
+          "action": "call",
+          "target": "close"
+        }
+      ]
+    },
+    {
+      "id": "push_pro_trial_day7",
+      "message": "🐗 So, how's the hustle going?\n\nOne week with PRO already! Time for a quick check-in!\nHanded out keys for a test drive?\nFound your first customers?\nChecked your analytics?\n\nBy the way, just three customers could cover the cost of PRO. Sell your three included Unlim keys for €8 each per month, and that's €24 in revenue against a €20 subscription. The Boar likes those numbers :)\n\nYou've still got another week of your PRO trial. But if PRO's already your thing, you can switch to a paid subscription at a discount — €10 instead of €20 for your first month!",
+      "buttons": [
+        {
+          "label": "Go PRO",
+          "action": "url",
+          "target": "https://t.me/tribute/app?startapp=s1fxs"
+        },
+        {
+          "label": "Close",
+          "action": "call",
+          "target": "close"
+        }
+      ]
+    },
+    {
+      "id": "push_pro_trial_day10",
+      "message": "How are those numbers looking?\n\nSettled on your key prices yet? Enter your prices in the key details and see how much your brigade could bring in.\n\nAnd check that everything's working for your users. Keeping a customer is easier than finding a new one :)\n\nThe Boar loves it when the numbers add up!",
+      "buttons": [
+        {
+          "label": "Open Key Desk",
+          "action": "url",
+          "target": "https://vpn.works"
+        },
+        {
+          "label": "Understanding your analytics",
+          "action": "url",
+          "target": "https://vpngen.atlassian.net/wiki/spaces/VG/pages/1372815361/Generator+PRO+14"
+        },
+        {
+          "label": "Close",
+          "action": "call",
+          "target": "close"
+        }
+      ]
+    },
+    {
+      "id": "push_pro_trial_2d",
+      "message": "⏳ Two days left on your PRO trial!\n\nIs your brigade making a profit yet? If you want to keep going, your first month will cost €10 instead of €20.\n\nWhat happens if you don't subscribe to PRO? Paid keys will be deactivated. Your free keys will remain available, but without the benefits of PRO. Due to ongoing internet restrictions, connections may be unstable or unavailable in some regions.\n\nThe Boar hopes you're sticking around :)",
+      "buttons": [
+        {
+          "label": "Continue with PRO",
+          "action": "url",
+          "target": "https://t.me/tribute/app?startapp=s1fxs"
+        },
+        {
+          "label": "Close",
+          "action": "call",
+          "target": "close"
+        }
+      ]
+    },
+    {
+      "id": "push_pro_trial_1d",
+      "message": "🐗 AAAAH, your PRO trial ends tomorrow!\n\nThe Boar's panicking a little. But hey, no panic :)\n\nYou've still got a full day to look back on your PRO trial and decide whether to keep this thing going.\n\nDon't forget: if you don't subscribe to PRO, paid keys will be deactivated tomorrow. Your free keys will remain available, but without the benefits of PRO. Due to ongoing internet restrictions, connections may be unstable or unavailable in some regions.\n\nIf you're sticking with PRO, your first month is just €10 instead of €20!\n\nLet's keep this thing going!",
+      "buttons": [
+        {
+          "label": "Stay with PRO",
+          "action": "url",
+          "target": "https://t.me/tribute/app?startapp=s1fxs"
+        },
+        {
+          "label": "Close",
+          "action": "call",
+          "target": "close"
+        }
+      ]
+    },
+    {
+      "id": "push_pro_trial_ended",
+      "message": "🐗 Your PRO trial has ended\n\nPaid keys have been deactivated, and PRO brigade tools are no longer available. Your free keys will remain available, but without the benefits of PRO. Due to ongoing internet restrictions, connections may be unstable or unavailable in some regions.\n\nWant to keep things rolling? Your first month of PRO will cost €10 instead of €20.\n\nIf something was missing from PRO, tell us. We'd love to hear your ideas!\n\nThanks for giving PRO a try! The Boar and Generator are staying in touch :)",
+      "buttons": [
+        {
+          "label": "Go PRO again",
+          "action": "url",
+          "target": "https://t.me/tribute/app?startapp=s1fxs"
+        },
+        {
+          "label": "Share feedback",
+          "action": "url",
+          "target": "{{support_url}}"
+        },
+        {
+          "label": "Close",
+          "action": "call",
+          "target": "close"
+        }
+      ]
+    },
+    {
+      "id": "push_pro_paid_3d",
+      "message": "⏳ Your paid PRO period ends in three days\n\nRenew the subscription to keep your paid keys and the PRO brigade tools working.\n\nAfter the paid period ends there is one week to renew. Then paid keys are deactivated and the brigade becomes a regular one.",
+      "buttons": [
+        {
+          "label": "Renew PRO",
+          "action": "url",
+          "target": "https://t.me/tribute/app?startapp=s1fxs"
+        },
+        {
+          "label": "Close",
+          "action": "call",
+          "target": "close"
+        }
+      ]
+    },
+    {
+      "id": "push_pro_expired",
+      "message": "🐗 Your PRO subscription has ended\n\nPaid keys are deactivated and the PRO brigade tools are unavailable. Your free keys keep working.\n\nWant to come back? You can switch PRO on again any time.",
+      "buttons": [
+        {
+          "label": "Go PRO again",
+          "action": "url",
+          "target": "https://t.me/tribute/app?startapp=s1fxs"
+        },
+        {
+          "label": "Ask a question",
+          "action": "url",
+          "target": "{{support_url}}"
+        },
+        {
+          "label": "Close",
+          "action": "call",
+          "target": "close"
+        }
+      ]
     }
   ],
-  "updated_at": "2026-12-08T00:00:00Z"
+  "updated_at": "2026-12-17T00:00:00Z"
 }

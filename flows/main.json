@@ -17,6 +17,11 @@
           "target": "vip_quiz"
         },
         {
+          "label": "VIP / PRO 🚀",
+          "action": "goto",
+          "target": "miniapp_launch"
+        },
+        {
           "label": "Задать вопрос",
           "action": "url",
           "target": "{{support_url}}"
