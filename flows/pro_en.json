@@ -427,7 +427,7 @@
     },
     {
       "id": "pro_key_kind",
-      "message": "A new socket key for your PRO brigade 🔑\n\nPick the kind. Basic is regular speed, Unlim has no limits. The key shows up in Key Desk a few seconds after it is issued.",
+      "message": "A new PRO key for your brigade 🔑\n\nPick the kind. Basic is regular speed, Unlim has no limits. The key shows up in Key Desk a few seconds after it is issued.",
       "buttons": [
         {
           "label": "Basic",
@@ -448,7 +448,7 @@
     },
     {
       "id": "pro_key_issued",
-      "message": "Done! Your {{kind}} key is issued ✅\n\nIt is already in Key Desk, in the socket keys section, named {{key_name}}. Active socket keys in total: {{active}}.",
+      "message": "Done! Your {{kind}} key is issued ✅\n\nIt is already in Key Desk, in the PRO keys section, named {{key_name}}. Active PRO keys in total: {{active}}.",
       "buttons": [
         {
           "label": "Open Key Desk",
@@ -464,7 +464,7 @@
     },
     {
       "id": "pro_key_not_paid",
-      "message": "Extra socket keys come with a paid PRO. During the trial your brigade already has three included keys - plenty to try everything out 😉",
+      "message": "Extra PRO keys come with a paid PRO. During the trial your brigade already has three included keys - plenty to try everything out 😉",
       "buttons": [
         {
           "label": "Main menu",
@@ -491,7 +491,7 @@
     },
     {
       "id": "pro_key_cap",
-      "message": "This brigade has reached its socket key limit. Write to support and we will work out individual terms.",
+      "message": "This brigade has reached its PRO key limit. Write to support and we will work out individual terms.",
       "buttons": [
         {
           "label": "Ask a question",
