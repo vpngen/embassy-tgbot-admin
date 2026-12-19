@@ -424,7 +424,135 @@
           "target": "close"
         }
       ]
+    },
+    {
+      "id": "pro_key_kind",
+      "message": "A new socket key for your PRO brigade 🔑\n\nPick the kind. Basic is regular speed, Unlim has no limits. The key shows up in Key Desk a few seconds after it is issued.",
+      "buttons": [
+        {
+          "label": "Basic",
+          "action": "goto",
+          "target": "pro_key_basic"
+        },
+        {
+          "label": "Unlim",
+          "action": "goto",
+          "target": "pro_key_unlim"
+        },
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        }
+      ]
+    },
+    {
+      "id": "pro_key_issued",
+      "message": "Done! Your {{kind}} key is issued ✅\n\nIt is already in Key Desk, in the socket keys section, named {{key_name}}. Active socket keys in total: {{active}}.",
+      "buttons": [
+        {
+          "label": "Open Key Desk",
+          "action": "url",
+          "target": "https://vpn.works"
+        },
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        }
+      ]
+    },
+    {
+      "id": "pro_key_not_paid",
+      "message": "Extra socket keys come with a paid PRO. During the trial your brigade already has three included keys - plenty to try everything out 😉",
+      "buttons": [
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        },
+        {
+          "label": "Ask a question",
+          "action": "url",
+          "target": "{{support_url}}"
+        }
+      ]
+    },
+    {
+      "id": "pro_key_rate_limited",
+      "message": "Not so fast 🙂 The next key can be issued after {{until}}.",
+      "buttons": [
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        }
+      ]
+    },
+    {
+      "id": "pro_key_cap",
+      "message": "This brigade has reached its socket key limit. Write to support and we will work out individual terms.",
+      "buttons": [
+        {
+          "label": "Ask a question",
+          "action": "url",
+          "target": "{{support_url}}"
+        },
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        }
+      ]
+    },
+    {
+      "id": "pro_key_not_owner",
+      "message": "We could not find a PRO brigade for this account. If you already have PRO, tap \"Get PRO\" and pass the check by brigadier name and six words.",
+      "buttons": [
+        {
+          "label": "Get PRO",
+          "action": "goto",
+          "target": "pro_start"
+        },
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        }
+      ]
+    },
+    {
+      "id": "pro_key_no_billing",
+      "message": "We cannot issue the key yet: the brigade is not linked to billing. Write to support, it takes a couple of minutes to fix.",
+      "buttons": [
+        {
+          "label": "Ask a question",
+          "action": "url",
+          "target": "{{support_url}}"
+        },
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        }
+      ]
+    },
+    {
+      "id": "pro_key_failed",
+      "message": "Something went wrong, the key was not issued (code {{code}}). Try again in a minute or write to support.",
+      "buttons": [
+        {
+          "label": "Ask a question",
+          "action": "url",
+          "target": "{{support_url}}"
+        },
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        }
+      ]
     }
   ],
-  "updated_at": "2026-12-17T00:00:00Z"
+  "updated_at": "2026-12-19T00:00:00Z"
 }
