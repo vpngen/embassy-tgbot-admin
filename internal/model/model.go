@@ -12,13 +12,22 @@ type Flow struct {
 
 // Stage represents a single step in a conversation flow.
 type Stage struct {
-	ID        string   `json:"id"`
-	Message   string   `json:"message"`
-	Buttons   []Button `json:"buttons,omitempty"`
-	Input     string   `json:"input,omitempty"`      // "text", "photo", "reaction", "none", ""
-	OnSuccess string   `json:"on_success,omitempty"` // next stage ID on success
-	OnFailure string   `json:"on_failure,omitempty"` // next stage ID on failure
-	Action    string   `json:"action,omitempty"`     // named action: "call_ministry", "req_vip", "put_receipt", etc.
+	ID        string    `json:"id"`
+	Message   string    `json:"message"`
+	Buttons   []Button  `json:"buttons,omitempty"`
+	Input     string    `json:"input,omitempty"`      // "text", "photo", "reaction", "none", ""
+	OnSuccess string    `json:"on_success,omitempty"` // next stage ID on success
+	OnFailure string    `json:"on_failure,omitempty"` // next stage ID on failure
+	Action    string    `json:"action,omitempty"`     // named action: "call_ministry", "req_vip", "put_receipt", etc.
+	Document  *Document `json:"document,omitempty"`   // a file the bot sends with the stage text (pushes)
+}
+
+// Document is a file the bot sends along with a stage's text, as a Telegram
+// document with the text as its caption. File is a Telegram file_id (per bot
+// token, so stage and prod keep their own) or an https URL Telegram fetches
+// itself (20 MB cap).
+type Document struct {
+	File string `json:"file"`
 }
 
 // Button represents an inline keyboard button shown to the user.

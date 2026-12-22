@@ -4,12 +4,17 @@
   "stages": [
     {
       "id": "pro_start",
-      "message": "Try a PRO brigade 🚀\n\nPRO is a brigade with extra powers: paid keys for your users, analytics and achievements in the key manager.\n\n*A regular brigade* gets PRO free for 14 days. *A VIP brigade* becomes PRO right away - the first month is free.\n\nTo find your brigade we need *the brigadier's name and the 6 magic words*. Shall we start?",
+      "message": "A PRO brigade 🚀\n\nPRO is a brigade with extra powers: paid keys for your users, analytics and achievements in the key manager. The first 14 days are free.\n\nAlready have a brigade? We'll add PRO to it - we need *the brigadier's name and the 6 magic words*. *A VIP brigade* becomes PRO right away, the first month is free.\n\nNo brigade yet? Let's create a new PRO brigade right now.",
       "buttons": [
         {
-          "label": "Start",
+          "label": "I already have a brigade",
           "action": "goto",
           "target": "pro_name"
+        },
+        {
+          "label": "I want a new PRO brigade",
+          "action": "goto",
+          "target": "pro_new"
         },
         {
           "label": "Main menu",
@@ -139,6 +144,22 @@
       ]
     },
     {
+      "id": "push_pro_paid_started",
+      "message": "PRO is paid 🚀\n\nYour subscription runs until {{until}}. PRO Basic and PRO Unlim keys are issued right from the keydesk: the New key button. The card for the next payments comes in a separate message.\n\nIf anything looks wrong, write to us.",
+      "buttons": [
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        },
+        {
+          "label": "Ask a question",
+          "action": "url",
+          "target": "{{support_url}}"
+        }
+      ]
+    },
+    {
       "id": "pro_already_active",
       "message": "Your brigade is PRO already 😎 - until {{until}}.\n\nIf you think this is a mistake, write to support.",
       "buttons": [
@@ -215,6 +236,138 @@
           "label": "Ask a question",
           "action": "url",
           "target": "{{support_url}}"
+        }
+      ]
+    },
+    {
+      "id": "pro_new",
+      "message": "A new PRO brigade 🐗\n\nI'll create a brigade with PRO on for 14 days: three Unlim keys are already inside, extra keys are free during the trial.\n\nYou'll get *the brigadier's name, the 6 magic words and your key*. Keep the words safe - without them the brigade can't be restored.\n\nOne new PRO brigade per Telegram account. Shall we?",
+      "buttons": [
+        {
+          "label": "Create a PRO brigade",
+          "action": "call",
+          "target": "pro_new_create"
+        },
+        {
+          "label": "Back",
+          "action": "goto",
+          "target": "pro_start"
+        },
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        }
+      ]
+    },
+    {
+      "id": "pro_new_wait",
+      "message": "Creating your brigade, this takes about a minute ⏳",
+      "buttons": []
+    },
+    {
+      "id": "pro_new_done",
+      "message": "🐗 Done, you're a PRO brigade leader! The Boar approves 😎\n\nIn a moment you'll get *the brigadier's name, the 6 magic words and your key* - keep them safe.\n\nPRO is on for {{days}} days, until {{until}}:\n— Create and sell paid keys\n— Brigade analytics\n— Tracking income and expenses\n— Tips from the Boar\n\nThree Unlim keys are already in Key Desk, extra keys are free during the trial. Over the next two weeks we'll send tips on getting settled and making the subscription pay for itself.",
+      "buttons": [
+        {
+          "label": "Check out Key Desk",
+          "action": "url",
+          "target": "https://vpn.works"
+        },
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        }
+      ]
+    },
+    {
+      "id": "pro_new_has_brigade",
+      "message": "This account already has a brigade 🙂 We don't create a second one, but PRO can be added to yours: tap «I already have a brigade» and give the brigadier's name and the 6 magic words.",
+      "buttons": [
+        {
+          "label": "I already have a brigade",
+          "action": "goto",
+          "target": "pro_name"
+        },
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        }
+      ]
+    },
+    {
+      "id": "pro_new_trial_used",
+      "message": "This account has already had its PRO trial 🙈 A new PRO brigade can't be created a second time.\n\nWant PRO for good? Write to support and we'll set it up.",
+      "buttons": [
+        {
+          "label": "Write to support",
+          "action": "url",
+          "target": "{{support_url}}"
+        },
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        }
+      ]
+    },
+    {
+      "id": "pro_new_no_slots",
+      "message": "The PRO servers have no free room right now 🙏 We're adding more - please check back a little later. If you already have a brigade, PRO can be added to it right now.",
+      "buttons": [
+        {
+          "label": "I already have a brigade",
+          "action": "goto",
+          "target": "pro_name"
+        },
+        {
+          "label": "Ask a question",
+          "action": "url",
+          "target": "{{support_url}}"
+        },
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        }
+      ]
+    },
+    {
+      "id": "pro_new_closed",
+      "message": "We're not creating new PRO brigades at the moment. Please check back a little later 🙏",
+      "buttons": [
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        },
+        {
+          "label": "Ask a question",
+          "action": "url",
+          "target": "{{support_url}}"
+        }
+      ]
+    },
+    {
+      "id": "pro_new_failed",
+      "message": "Something went wrong and the brigade wasn't created 😔 Try again in a couple of minutes or write to support.",
+      "buttons": [
+        {
+          "label": "Try again",
+          "action": "goto",
+          "target": "pro_new"
+        },
+        {
+          "label": "Ask a question",
+          "action": "url",
+          "target": "{{support_url}}"
+        },
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
         }
       ]
     },
@@ -305,7 +458,7 @@
         {
           "label": "Go PRO",
           "action": "url",
-          "target": "https://t.me/tribute/app?startapp=s1fxs"
+          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=c510ec38-ac7e-4557-86d7-616fc2630327&telegram_user_id={{telegram_id}}"
         },
         {
           "label": "Close",
@@ -342,7 +495,7 @@
         {
           "label": "Continue with PRO",
           "action": "url",
-          "target": "https://t.me/tribute/app?startapp=s1fxs"
+          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=c510ec38-ac7e-4557-86d7-616fc2630327&telegram_user_id={{telegram_id}}"
         },
         {
           "label": "Close",
@@ -358,7 +511,7 @@
         {
           "label": "Stay with PRO",
           "action": "url",
-          "target": "https://t.me/tribute/app?startapp=s1fxs"
+          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=c510ec38-ac7e-4557-86d7-616fc2630327&telegram_user_id={{telegram_id}}"
         },
         {
           "label": "Close",
@@ -374,7 +527,7 @@
         {
           "label": "Go PRO again",
           "action": "url",
-          "target": "https://t.me/tribute/app?startapp=s1fxs"
+          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=c510ec38-ac7e-4557-86d7-616fc2630327&telegram_user_id={{telegram_id}}"
         },
         {
           "label": "Share feedback",
@@ -395,7 +548,23 @@
         {
           "label": "Renew PRO",
           "action": "url",
-          "target": "https://t.me/tribute/app?startapp=s1fxs"
+          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=c510ec38-ac7e-4557-86d7-616fc2630327&telegram_user_id={{telegram_id}}"
+        },
+        {
+          "label": "Close",
+          "action": "call",
+          "target": "close"
+        }
+      ]
+    },
+    {
+      "id": "push_pro_invoice",
+      "message": "🧾 PRO invoice for {{period_from}} - {{period_to}}: *{{amount}}*\n\nIt covers the PRO subscription for the next month and the keys beyond the subscription for the past month ({{keys}}), billed by the day as in the Key Desk «Invoices» tab.\n\nOnce paid, PRO continues for a month. If it stays unpaid, in a week the paid keys switch off and the brigade becomes a regular one.",
+      "buttons": [
+        {
+          "label": "Pay",
+          "action": "url",
+          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=c510ec38-ac7e-4557-86d7-616fc2630327&telegram_user_id={{telegram_id}}"
         },
         {
           "label": "Close",
@@ -411,7 +580,7 @@
         {
           "label": "Go PRO again",
           "action": "url",
-          "target": "https://t.me/tribute/app?startapp=s1fxs"
+          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=c510ec38-ac7e-4557-86d7-616fc2630327&telegram_user_id={{telegram_id}}"
         },
         {
           "label": "Ask a question",
@@ -464,7 +633,7 @@
     },
     {
       "id": "pro_key_not_paid",
-      "message": "Extra PRO keys come with a paid PRO. During the trial your brigade already has three included keys - plenty to try everything out 😉",
+      "message": "Extra PRO keys are issued while PRO is active. The subscription is not active right now - renew it and the keys are available again.",
       "buttons": [
         {
           "label": "Main menu",
@@ -491,7 +660,7 @@
     },
     {
       "id": "pro_key_cap",
-      "message": "This brigade has reached its PRO key limit. Write to support and we will work out individual terms.",
+      "message": "This brigade has reached its PRO key limit. During the trial that is 20 extra Basic and 20 Unlim keys - once PRO is paid you can issue more. Need special terms? Write to support.",
       "buttons": [
         {
           "label": "Ask a question",

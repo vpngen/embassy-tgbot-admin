@@ -120,7 +120,8 @@ func (h *Handler) updateFlow(w http.ResponseWriter, r *http.Request) {
 
 	// Validate stages
 	stageIDs := make(map[string]bool)
-	for _, s := range update.Stages {
+	for i := range update.Stages {
+		s := &update.Stages[i]
 		if s.ID == "" {
 			httpError(w, http.StatusBadRequest, "every stage must have an id")
 			return
@@ -130,6 +131,14 @@ func (h *Handler) updateFlow(w http.ResponseWriter, r *http.Request) {
 			return
 		}
 		stageIDs[s.ID] = true
+
+		// An emptied document field means "no document" (the editor clears it that way).
+		if s.Document != nil {
+			s.Document.File = strings.TrimSpace(s.Document.File)
+			if s.Document.File == "" {
+				s.Document = nil
+			}
+		}
 	}
 
 	// Validate cross-references

@@ -4,12 +4,17 @@
   "stages": [
     {
       "id": "pro_start",
-      "message": "PRO-бригада на пробу 🚀\n\nPRO - это бригада с расширенными возможностями: платные ключи для твоих пользователей, аналитика и ачивки в ключнице.\n\n*Обычная бригада* получает PRO бесплатно на 14 дней. *VIP-бригада* становится PRO сразу - первый месяц бесплатно.\n\nЧтобы мы нашли твою бригаду, понадобятся *имя бригадира и 6 волшебных слов*. Начнём?",
+      "message": "PRO-бригада 🚀\n\nPRO - это бригада с расширенными возможностями: платные ключи для твоих пользователей, аналитика и ачивки в ключнице. Первые 14 дней - бесплатно.\n\nУже есть бригада? Подключим PRO к ней - понадобятся *имя бригадира и 6 волшебных слов*. *VIP-бригада* становится PRO сразу, первый месяц бесплатно.\n\nБригады ещё нет? Создадим новую PRO-бригаду прямо сейчас.",
       "buttons": [
         {
-          "label": "Начать",
+          "label": "У меня уже есть бригада",
           "action": "goto",
           "target": "pro_name"
+        },
+        {
+          "label": "Хочу новую PRO-бригаду",
+          "action": "goto",
+          "target": "pro_new"
         },
         {
           "label": "Главное меню",
@@ -139,6 +144,22 @@
       ]
     },
     {
+      "id": "push_pro_paid_started",
+      "message": "PRO оплачен 🚀\n\nПодписка активна до {{until}}. Ключи PRO Basic и PRO Unlim выпускаются прямо из ключницы: кнопка «Новый ключ». Карту для следующих оплат пришлём отдельным сообщением.\n\nЕсли что-то не так - напиши нам.",
+      "buttons": [
+        {
+          "label": "Главное меню",
+          "action": "goto",
+          "target": "welcome"
+        },
+        {
+          "label": "Задать вопрос",
+          "action": "url",
+          "target": "{{support_url}}"
+        }
+      ]
+    },
+    {
       "id": "pro_already_active",
       "message": "Твоя бригада уже PRO 😎 - до {{until}}.\n\nЕсли ты считаешь, что произошла ошибка, напиши в поддержку.",
       "buttons": [
@@ -215,6 +236,138 @@
           "label": "Задать вопрос",
           "action": "url",
           "target": "{{support_url}}"
+        }
+      ]
+    },
+    {
+      "id": "pro_new",
+      "message": "Новая PRO-бригада 🐗\n\nСоздам бригаду сразу с PRO на 14 дней: три безлимитных ключа уже внутри, дополнительные ключи в пробный период бесплатно.\n\nВ ответ пришлю *имя бригадира, 6 волшебных слов и твой ключ*. Сохрани слова - без них бригаду не восстановить.\n\nОдна новая PRO-бригада на один аккаунт Telegram. Создаём?",
+      "buttons": [
+        {
+          "label": "Создать PRO-бригаду",
+          "action": "call",
+          "target": "pro_new_create"
+        },
+        {
+          "label": "Назад",
+          "action": "goto",
+          "target": "pro_start"
+        },
+        {
+          "label": "Главное меню",
+          "action": "goto",
+          "target": "welcome"
+        }
+      ]
+    },
+    {
+      "id": "pro_new_wait",
+      "message": "Создаю бригаду, это займёт около минуты ⏳",
+      "buttons": []
+    },
+    {
+      "id": "pro_new_done",
+      "message": "🐗 Готово, ты PRO-бригадир! Кабанчик одобряет 😎\n\nСейчас пришлю *имя бригадира, 6 волшебных слов и ключ* для подключения - сохрани их.\n\nPRO включён на {{days}} дней, до {{until}}:\n— Выпуск платных ключей\n— Аналитика бригады\n— Учет доходов и расходов\n— Рекомендации Кабанчика\n\nТри безлимитных ключа уже в Ключнице, дополнительные во время триала бесплатны. В ближайшие две недели пришлю советы, как освоиться и окупить подписку.",
+      "buttons": [
+        {
+          "label": "Посмотреть Ключницу",
+          "action": "url",
+          "target": "https://vpn.works"
+        },
+        {
+          "label": "Главное меню",
+          "action": "goto",
+          "target": "welcome"
+        }
+      ]
+    },
+    {
+      "id": "pro_new_has_brigade",
+      "message": "У этого аккаунта уже есть бригада 🙂 Вторую мы не создаём, но PRO можно подключить к твоей: нажми «У меня уже есть бригада» и назови имя бригадира и 6 волшебных слов.",
+      "buttons": [
+        {
+          "label": "У меня уже есть бригада",
+          "action": "goto",
+          "target": "pro_name"
+        },
+        {
+          "label": "Главное меню",
+          "action": "goto",
+          "target": "welcome"
+        }
+      ]
+    },
+    {
+      "id": "pro_new_trial_used",
+      "message": "Пробный PRO у этого аккаунта уже был 🙈 Новую PRO-бригаду второй раз создать нельзя.\n\nХочешь PRO насовсем? Напиши в поддержку - подключим.",
+      "buttons": [
+        {
+          "label": "Напишу в поддержку",
+          "action": "url",
+          "target": "{{support_url}}"
+        },
+        {
+          "label": "Главное меню",
+          "action": "goto",
+          "target": "welcome"
+        }
+      ]
+    },
+    {
+      "id": "pro_new_no_slots",
+      "message": "Сейчас на PRO-серверах нет свободных мест 🙏 Мы добавляем новые - загляни чуть позже. Если бригада у тебя уже есть, PRO можно подключить к ней прямо сейчас.",
+      "buttons": [
+        {
+          "label": "У меня уже есть бригада",
+          "action": "goto",
+          "target": "pro_name"
+        },
+        {
+          "label": "Задать вопрос",
+          "action": "url",
+          "target": "{{support_url}}"
+        },
+        {
+          "label": "Главное меню",
+          "action": "goto",
+          "target": "welcome"
+        }
+      ]
+    },
+    {
+      "id": "pro_new_closed",
+      "message": "Сейчас мы временно не создаём новые PRO-бригады. Загляни чуть позже 🙏",
+      "buttons": [
+        {
+          "label": "Главное меню",
+          "action": "goto",
+          "target": "welcome"
+        },
+        {
+          "label": "Задать вопрос",
+          "action": "url",
+          "target": "{{support_url}}"
+        }
+      ]
+    },
+    {
+      "id": "pro_new_failed",
+      "message": "Что-то пошло не так, бригаду создать не удалось 😔 Попробуй ещё раз через пару минут или напиши в поддержку.",
+      "buttons": [
+        {
+          "label": "Попробовать ещё раз",
+          "action": "goto",
+          "target": "pro_new"
+        },
+        {
+          "label": "Задать вопрос",
+          "action": "url",
+          "target": "{{support_url}}"
+        },
+        {
+          "label": "Главное меню",
+          "action": "goto",
+          "target": "welcome"
         }
       ]
     },
@@ -305,7 +458,7 @@
         {
           "label": "Взять PRO-подписку",
           "action": "url",
-          "target": "https://t.me/tribute/app?startapp=s1fxs"
+          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=c510ec38-ac7e-4557-86d7-616fc2630327&telegram_user_id={{telegram_id}}"
         },
         {
           "label": "Закрыть",
@@ -342,7 +495,7 @@
         {
           "label": "Продолжить с PRO",
           "action": "url",
-          "target": "https://t.me/tribute/app?startapp=s1fxs"
+          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=c510ec38-ac7e-4557-86d7-616fc2630327&telegram_user_id={{telegram_id}}"
         },
         {
           "label": "Закрыть",
@@ -358,7 +511,7 @@
         {
           "label": "Остаться с PRO",
           "action": "url",
-          "target": "https://t.me/tribute/app?startapp=s1fxs"
+          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=c510ec38-ac7e-4557-86d7-616fc2630327&telegram_user_id={{telegram_id}}"
         },
         {
           "label": "Закрыть",
@@ -374,7 +527,7 @@
         {
           "label": "Снова стать PRO",
           "action": "url",
-          "target": "https://t.me/tribute/app?startapp=s1fxs"
+          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=c510ec38-ac7e-4557-86d7-616fc2630327&telegram_user_id={{telegram_id}}"
         },
         {
           "label": "Написать фидбек",
@@ -395,7 +548,23 @@
         {
           "label": "Продлить PRO",
           "action": "url",
-          "target": "https://t.me/tribute/app?startapp=s1fxs"
+          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=c510ec38-ac7e-4557-86d7-616fc2630327&telegram_user_id={{telegram_id}}"
+        },
+        {
+          "label": "Закрыть",
+          "action": "call",
+          "target": "close"
+        }
+      ]
+    },
+    {
+      "id": "push_pro_invoice",
+      "message": "🧾 Инвойс PRO за {{period_from}} - {{period_to}}: *{{amount}}*\n\nВ сумме подписка PRO на следующий месяц и ключи сверх подписки за прошедший месяц ({{keys}}) - по дням работы, как в разделе «Инвойсы» в Ключнице.\n\nПосле оплаты PRO продлится на месяц. Если не оплатить, через неделю платные ключи выключатся, а бригада станет обычной.",
+      "buttons": [
+        {
+          "label": "Оплатить",
+          "action": "url",
+          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=c510ec38-ac7e-4557-86d7-616fc2630327&telegram_user_id={{telegram_id}}"
         },
         {
           "label": "Закрыть",
@@ -411,7 +580,7 @@
         {
           "label": "Снова стать PRO",
           "action": "url",
-          "target": "https://t.me/tribute/app?startapp=s1fxs"
+          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=c510ec38-ac7e-4557-86d7-616fc2630327&telegram_user_id={{telegram_id}}"
         },
         {
           "label": "Задать вопрос",
@@ -464,7 +633,7 @@
     },
     {
       "id": "pro_key_not_paid",
-      "message": "Дополнительные PRO-ключи доступны после оплаты PRO. На пробном периоде в бригаде уже есть три включённых ключа - этого хватит, чтобы всё попробовать 😉",
+      "message": "Дополнительные PRO-ключи выпускаются, пока PRO активен. Сейчас подписка не активна - оформи её, и ключи снова будут доступны.",
       "buttons": [
         {
           "label": "Главное меню",
@@ -491,7 +660,7 @@
     },
     {
       "id": "pro_key_cap",
-      "message": "Для одной бригады достигнут предел PRO-ключей. Напиши в поддержку - обсудим индивидуальные условия.",
+      "message": "Достигнут предел PRO-ключей для этой бригады. В пробном периоде это 20 дополнительных Basic и 20 Unlim - после оплаты PRO можно выпускать дальше. Нужны особые условия? Напиши в поддержку.",
       "buttons": [
         {
           "label": "Задать вопрос",
