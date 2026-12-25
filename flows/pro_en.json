@@ -376,11 +376,6 @@
       "message": "📚 A PRO cheat sheet from the Boar!\n\nThe guide has everything you need to get started: creating keys, finding customers, setting prices, and making PRO pay for itself.\n\nPlus ready-to-send messages and a plan for your first 14 days. Save it for later :)",
       "buttons": [
         {
-          "label": "Read the guide",
-          "action": "url",
-          "target": "https://vpngen.atlassian.net/wiki/spaces/VG/pages/1372815361/Generator+PRO+14"
-        },
-        {
           "label": "Close",
           "action": "call",
           "target": "close"
@@ -435,11 +430,6 @@
       "message": "🔑 Two weeks on the house!\n\nThree Unlim keys are included in PRO. During your trial, extra Basic and Unlim keys are free too.\n\nOffer your friends, family and brigade members a free test drive. Let them see the difference for themselves! Just let them know their free access ends when your trial does.\n\nThe PRO guide covers pricing and your first sale.",
       "buttons": [
         {
-          "label": "Check out the guide",
-          "action": "url",
-          "target": "https://vpngen.atlassian.net/wiki/spaces/VG/pages/1372815361/Generator+PRO+14"
-        },
-        {
           "label": "Close",
           "action": "call",
           "target": "close"
@@ -450,11 +440,6 @@
       "id": "push_pro_trial_day5",
       "message": "🐗 Time to get the ball rolling!\n\nHanded out keys for a test drive? Ask your users if everything works and whether they'd like to keep using paid VPN.\n\nTime to set a price and offer to extend their access. The guide has pricing examples and ready-to-send messages for your first customers.",
       "buttons": [
-        {
-          "label": "How to set your price",
-          "action": "url",
-          "target": "https://vpngen.atlassian.net/wiki/spaces/VG/pages/1372815361/Generator+PRO+14"
-        },
         {
           "label": "Close",
           "action": "call",
@@ -486,11 +471,6 @@
           "label": "Open Key Desk",
           "action": "url",
           "target": "https://vpn.works"
-        },
-        {
-          "label": "Understanding your analytics",
-          "action": "url",
-          "target": "https://vpngen.atlassian.net/wiki/spaces/VG/pages/1372815361/Generator+PRO+14"
         },
         {
           "label": "Close",
