@@ -585,6 +585,38 @@
       ]
     },
     {
+      "id": "push_pro_invoice_credit",
+      "message": "🧾 The Boar's done the maths!\n\nYour PRO invoice for {{period_from}} - {{period_to}}: {{total}}. {{credit}} was covered by your VIP balance, amount due: *{{amount}}*. Balance left: {{credit_left}}.\n\nThis covers next month's PRO subscription and extra keys for the past billing period ({{keys}}). Extra keys are billed by the day they were active. See the Invoices section in Key Desk for the breakdown.\n\nPay to extend PRO for another month. If the invoice remains unpaid for a week, paid PRO keys will be deactivated and your brigade will return to Free.",
+      "buttons": [
+        {
+          "label": "Pay",
+          "action": "url",
+          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=c510ec38-ac7e-4557-86d7-616fc2630327&telegram_user_id={{telegram_id}}"
+        },
+        {
+          "label": "Close",
+          "action": "call",
+          "target": "close"
+        }
+      ]
+    },
+    {
+      "id": "push_pro_invoice_covered",
+      "message": "🧾 The Boar's done the maths - nothing to pay!\n\nYour PRO invoice for {{period_from}} - {{period_to}}: {{total}}. It is fully covered by your VIP balance: {{credit}} applied, {{credit_left}} left.\n\nPRO is extended until {{next_until}}. See the Invoices section in Key Desk for the breakdown.",
+      "buttons": [
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        },
+        {
+          "label": "Close",
+          "action": "call",
+          "target": "close"
+        }
+      ]
+    },
+    {
       "id": "push_pro_expired",
       "message": "🐗 Your PRO subscription has ended\n\nPaid PRO keys have been deactivated, and PRO tools are no longer available. Your free keys are still there, but connections may be unreliable or unavailable due to current internet restrictions.\n\nReady to get back into business? Come back to PRO whenever you're ready. Stay connected :)",
       "buttons": [
