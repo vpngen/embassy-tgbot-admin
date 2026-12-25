@@ -1,0 +1,750 @@
+{
+  "id": "pro",
+  "name": "PRO Flow",
+  "stages": [
+    {
+      "id": "pro_start",
+      "message": "🐗 Ready to go PRO?\n\nCreate and sell paid VPN keys, track your brigade's income and expenses in Key Desk, and unlock achievements. The Boar will help you get the hang of it.\n\nAlready have a brigade? Free brigades get 14 days of PRO for free; VIP brigades get a full month. We'll need *your brigade leader's name and 6 magic words*.\n\nNo brigade yet? Let's create one with a free 14-day trial.",
+      "buttons": [
+        {
+          "label": "I already have a brigade",
+          "action": "goto",
+          "target": "pro_name"
+        },
+        {
+          "label": "I want a new PRO brigade",
+          "action": "goto",
+          "target": "pro_new"
+        },
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        }
+      ]
+    },
+    {
+      "id": "pro_name",
+      "message": "Let's find your brigade!\n\nEnter your full brigade leader name: an adjective and a laureate's surname. For example, “Веселый Эйнштейн” or “Потрясающая Кюри”.",
+      "buttons": [
+        {
+          "label": "Go back",
+          "action": "goto",
+          "target": "pro_start"
+        },
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        }
+      ],
+      "input": "text",
+      "on_success": "pro_words",
+      "on_failure": "pro_name_fail"
+    },
+    {
+      "id": "pro_name_fail",
+      "message": "Something looks off with that brigade leader name 🤔\n\nMake sure it includes *an adjective and a laureate's surname*. For example, “Веселый Эйнштейн” or “Потрясающая Кюри”.",
+      "buttons": [
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        }
+      ],
+      "input": "text",
+      "on_success": "pro_words",
+      "on_failure": "pro_name_fail"
+    },
+    {
+      "id": "pro_words",
+      "message": "Great! Now enter your 6 magic words ✨\n\nIn the same order we gave them to you.",
+      "buttons": [
+        {
+          "label": "Go back",
+          "action": "goto",
+          "target": "pro_name"
+        },
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        }
+      ],
+      "input": "text",
+      "on_failure": "pro_words_fail"
+    },
+    {
+      "id": "pro_words_fail",
+      "message": "Open sesame didn't work 🙈\n\nCheck your brigade leader name and all 6 magic words. Enter the words *in exactly the same order we gave them to you*.\n\nThe name consists of an adjective and a laureate's surname. For example, “Веселый Эйнштейн”.",
+      "buttons": [
+        {
+          "label": "Try again",
+          "action": "goto",
+          "target": "pro_name"
+        },
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        },
+        {
+          "label": "Ask a question",
+          "action": "url",
+          "target": "{{support_url}}"
+        }
+      ]
+    },
+    {
+      "id": "pro_identify_locked",
+      "message": "⏳ Time for a little breather. Because the details were entered incorrectly, you can try again in {{hours}} hours.\n\nNeed help? Get in touch.",
+      "buttons": [
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        },
+        {
+          "label": "Ask a question",
+          "action": "url",
+          "target": "{{support_url}}"
+        }
+      ]
+    },
+    {
+      "id": "pro_trial_started",
+      "message": "🐗 Look at you, a PRO brigade leader! The Boar approves 😎\n\nFor the next {{days}} days, you can create paid keys, explore analytics, track income and expenses, and get tips from the Boar.\n\nThree Unlim keys are included in PRO. Extra Basic and Unlim keys are free during your trial too.\n\nYour brigade is moving to a PRO server: the new Key Desk interface shows up within a day, and your keys and users keep working as usual meanwhile.\n\nOver the next two weeks, we'll send handy tips to help you get started and find your first customers. Let's roll!",
+      "buttons": [
+        {
+          "label": "Check out Key Desk",
+          "action": "url",
+          "target": "https://vpn.works"
+        },
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        }
+      ]
+    },
+    {
+      "id": "pro_paid_started",
+      "message": "🐗 Your VIP brigade is now PRO!\n\nYour first month of PRO is free. Your first invoice will arrive here in the bot in a month. Nothing to pay until {{until}}.\n\nYour brigade is moving to a PRO server: paid keys, analytics and achievements show up in Key Desk within a day, and your keys and users keep working as usual meanwhile. The Boar is already in place 😎\n\nWe'll tell you about the card separately in the bot.",
+      "buttons": [
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        },
+        {
+          "label": "Ask a question",
+          "action": "url",
+          "target": "{{support_url}}"
+        }
+      ]
+    },
+    {
+      "id": "push_pro_paid_started",
+      "message": "🐗 PRO is paid up! Let's keep things rolling.\n\nYour subscription is active until {{until}}. Create Basic and Unlim keys right in Key Desk: just select New key.\n\nWe'll tell you about the card for future payments in a separate message.\n\nNeed help? Get in touch.",
+      "buttons": [
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        },
+        {
+          "label": "Ask a question",
+          "action": "url",
+          "target": "{{support_url}}"
+        }
+      ]
+    },
+    {
+      "id": "pro_already_active",
+      "message": "You're already PRO! 😎\n\nYour brigade's subscription is active until {{until}}.\n\nIf the date or status doesn't look right, contact support.",
+      "buttons": [
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        },
+        {
+          "label": "Write to support",
+          "action": "url",
+          "target": "{{support_url}}"
+        }
+      ]
+    },
+    {
+      "id": "pro_trial_used",
+      "message": "This brigade has already tried PRO. Each brigade gets just one free trial.\n\nWant to keep things rolling? Subscribe to PRO :)",
+      "buttons": [
+        {
+          "label": "Write to support",
+          "action": "url",
+          "target": "{{support_url}}"
+        },
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        }
+      ]
+    },
+    {
+      "id": "pro_trial_other_active",
+      "message": "You already have an active PRO trial on another brigade, until {{until}}.\n\nEach brigade gets just one free trial, and you can't run PRO trials on multiple brigades at the same time.\n\nWant to add PRO to this brigade right now? You can start a paid subscription.",
+      "buttons": [
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        },
+        {
+          "label": "Ask a question",
+          "action": "url",
+          "target": "{{support_url}}"
+        }
+      ]
+    },
+    {
+      "id": "pro_brigade_deleted",
+      "message": "Looks like this brigade is no longer around.\n\nRestore it first, then come back for PRO. See you soon!",
+      "buttons": [
+        {
+          "label": "Restore the brigade",
+          "action": "goto",
+          "target": "restore_start"
+        },
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        }
+      ]
+    },
+    {
+      "id": "pro_closed",
+      "message": "We're out of slots for free PRO trials, so we've paused them for now.\n\nPlease check back a little later!",
+      "buttons": [
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        },
+        {
+          "label": "Ask a question",
+          "action": "url",
+          "target": "{{support_url}}"
+        }
+      ]
+    },
+    {
+      "id": "pro_new",
+      "message": "🐗 A brand-new PRO brigade? Let's do it!\n\nYour first 14 days are free. Three Unlim keys are included, and extra Basic and Unlim keys are free during the trial.\n\nWe'll send *your brigade leader's name, 6 magic words and brigade leader key*. Keep them safe - you'll need your recovery details to restore access to your brigade.\n\nYou can create one new PRO brigade per Telegram account. Ready?",
+      "buttons": [
+        {
+          "label": "Create a PRO brigade",
+          "action": "call",
+          "target": "pro_new_create"
+        },
+        {
+          "label": "Back",
+          "action": "goto",
+          "target": "pro_start"
+        },
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        }
+      ]
+    },
+    {
+      "id": "pro_new_wait",
+      "message": "🐗 The Boar is getting your brigade ready. Give us about a minute.",
+      "buttons": []
+    },
+    {
+      "id": "pro_new_done",
+      "message": "🐗 You're officially a PRO brigade leader!\n\nWe'll send *your brigade leader's name, 6 magic words and brigade leader key* shortly. Keep them safe and private.\n\nYour free PRO trial lasts {{days}} days, until {{until}}. Paid keys, analytics, income and expense tracking and tips from the Boar are ready in Key Desk.\n\nThree Unlim keys are yours, and extra Basic and Unlim keys are free until your trial ends. We'll send tips to help you get started. Let's roll!",
+      "buttons": [
+        {
+          "label": "Check out Key Desk",
+          "action": "url",
+          "target": "https://vpn.works"
+        },
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        }
+      ]
+    },
+    {
+      "id": "pro_new_has_brigade",
+      "message": "This account already has a brigade. We can't create a second one, but we can add PRO to yours.\n\nTap “I already have a brigade” and enter your brigade leader name and 6 magic words.",
+      "buttons": [
+        {
+          "label": "I already have a brigade",
+          "action": "goto",
+          "target": "pro_name"
+        },
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        }
+      ]
+    },
+    {
+      "id": "pro_new_trial_used",
+      "message": "This account has already had a free PRO trial. We can't create another new trial brigade for you.\n\nWant to keep things rolling? Subscribe to PRO :)",
+      "buttons": [
+        {
+          "label": "Write to support",
+          "action": "url",
+          "target": "{{support_url}}"
+        },
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        }
+      ]
+    },
+    {
+      "id": "pro_new_no_slots",
+      "message": "We're out of slots for new PRO brigades right now. We're working on it!\n\nAlready have a brigade? You can add PRO to it. Otherwise, check back a little later.",
+      "buttons": [
+        {
+          "label": "I already have a brigade",
+          "action": "goto",
+          "target": "pro_name"
+        },
+        {
+          "label": "Ask a question",
+          "action": "url",
+          "target": "{{support_url}}"
+        },
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        }
+      ]
+    },
+    {
+      "id": "pro_new_closed",
+      "message": "We've temporarily paused creation of new PRO brigades.\n\nCheck back a little later. Questions? We're here to help!",
+      "buttons": [
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        },
+        {
+          "label": "Ask a question",
+          "action": "url",
+          "target": "{{support_url}}"
+        }
+      ]
+    },
+    {
+      "id": "pro_new_failed",
+      "message": "We couldn't create your brigade. Even the Boar has an off day.\n\nTry again in a couple of minutes. If it still doesn't work, get in touch.",
+      "buttons": [
+        {
+          "label": "Try again",
+          "action": "goto",
+          "target": "pro_new"
+        },
+        {
+          "label": "Ask a question",
+          "action": "url",
+          "target": "{{support_url}}"
+        },
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        }
+      ]
+    },
+    {
+      "id": "push_pro_guide",
+      "message": "📚 A PRO cheat sheet from the Boar!\n\nThe guide has everything you need to get started: creating keys, finding customers, setting prices, and making PRO pay for itself.\n\nPlus ready-to-send messages and a plan for your first 14 days. Save it for later :)",
+      "buttons": [
+        {
+          "label": "Close",
+          "action": "call",
+          "target": "close"
+        }
+      ]
+    },
+    {
+      "id": "push_pro_card",
+      "message": "💳 The Boar's got a card for you!\n\nGenerator Card is a virtual Visa card we've issued for you. Use it to pay for PRO, international subscriptions and purchases.\n\nYour next PRO invoice will arrive here in the bot. Only you can top up your card. The button below opens your personal, single-use link. Don't share it with anyone.",
+      "buttons": [
+        {
+          "label": "Get the card",
+          "action": "url",
+          "target": "{{card_url}}"
+        },
+        {
+          "label": "Close",
+          "action": "call",
+          "target": "close"
+        }
+      ]
+    },
+    {
+      "id": "push_pro_card_gift",
+      "message": "Hi! Gift time - just in time for Christmas 🎄\n\nThank you for being with us at the VPN volunteers meetup! Here is the promised gift - Generator Card, also known as Kabanchik Pay.\n\nIt is a virtual VISA card for paying for foreign services, subscriptions and purchases on your travels. Works with Apple Pay and Google Pay.\n\nA small spoiler: Kabanchik Pay is one of the perks of our upcoming PRO :)\n\nQuestions about the card? Write to the VIP support bot: @vg\\_vip\\_bot.\n\nKeep this message: the link is single-use and issued to you alone.\n\nMerry Christmas! Stay in touch :)",
+      "buttons": [
+        {
+          "label": "Get the Generator Card",
+          "action": "url",
+          "target": "{{card_url}}"
+        }
+      ]
+    },
+    {
+      "id": "push_pro_trial_day1",
+      "message": "👀 Make yourself at home in Key Desk!\n\nTry creating different types of keys, play around with the filters, and check out your analytics.\n\nIf you get lost, restart the onboarding tour or open the PRO guide. The Boar's already there :)",
+      "buttons": [
+        {
+          "label": "Open Key Desk",
+          "action": "url",
+          "target": "https://vpn.works"
+        },
+        {
+          "label": "Close",
+          "action": "call",
+          "target": "close"
+        }
+      ]
+    },
+    {
+      "id": "push_pro_trial_day3",
+      "message": "🔑 Two weeks on the house!\n\nThree Unlim keys are included in PRO. During your trial, extra Basic and Unlim keys are free too.\n\nOffer your friends, family and brigade members a free test drive. Let them see the difference for themselves! Just let them know their free access ends when your trial does.\n\nThe PRO guide covers pricing and your first sale.",
+      "buttons": [
+        {
+          "label": "Close",
+          "action": "call",
+          "target": "close"
+        }
+      ]
+    },
+    {
+      "id": "push_pro_trial_day5",
+      "message": "🐗 Time to get the ball rolling!\n\nHanded out keys for a test drive? Ask your users if everything works and whether they'd like to keep using paid VPN.\n\nTime to set a price and offer to extend their access. The guide has pricing examples and ready-to-send messages for your first customers.",
+      "buttons": [
+        {
+          "label": "Close",
+          "action": "call",
+          "target": "close"
+        }
+      ]
+    },
+    {
+      "id": "push_pro_trial_day7",
+      "message": "🐗 So, how's the hustle going?\n\nOne week down! Handed out test keys? Found customers? Checked your analytics?\n\nSell your three included Unlim keys for €8 each per month and that's €24 in revenue against a €20 subscription. That could cover PRO already!\n\nYou've still got another week of your trial. But if PRO is already your thing, subscribe for €10 instead of €20 for your first month, then €20/month. Your trial ends when you pay.",
+      "buttons": [
+        {
+          "label": "Go PRO",
+          "action": "url",
+          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=c510ec38-ac7e-4557-86d7-616fc2630327&telegram_user_id={{telegram_id}}"
+        },
+        {
+          "label": "Close",
+          "action": "call",
+          "target": "close"
+        }
+      ]
+    },
+    {
+      "id": "push_pro_trial_day10",
+      "message": "📊 How are those numbers looking?\n\nEnter your selling price in each paid key's details and check your analytics to see what your brigade could bring in.\n\nRemember to record the payments you've actually received. The Boar likes numbers that add up, not just numbers that look good.\n\nAnd check that everything works for your customers. Keeping a customer is easier than finding a new one :)",
+      "buttons": [
+        {
+          "label": "Open Key Desk",
+          "action": "url",
+          "target": "https://vpn.works"
+        },
+        {
+          "label": "Close",
+          "action": "call",
+          "target": "close"
+        }
+      ]
+    },
+    {
+      "id": "push_pro_trial_2d",
+      "message": "⏳ Two days left on your PRO trial!\n\nWant to keep going? Your first paid month is €10 instead of €20, then €20/month.\n\nBefore the trial ends, deactivate any extra paid keys you no longer need to avoid charges after subscribing.\n\nWithout a subscription, paid PRO keys will be deactivated. Free keys will remain available, but ongoing internet restrictions may make connections unreliable or unavailable in some regions.",
+      "buttons": [
+        {
+          "label": "Continue with PRO",
+          "action": "url",
+          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=c510ec38-ac7e-4557-86d7-616fc2630327&telegram_user_id={{telegram_id}}"
+        },
+        {
+          "label": "Close",
+          "action": "call",
+          "target": "close"
+        }
+      ]
+    },
+    {
+      "id": "push_pro_trial_1d",
+      "message": "🐗 AAAAH, your PRO trial ends tomorrow!\n\nThe Boar's getting a little nervous, but there's no rush to panic :) You've still got a day to look back on your trial.\n\nContinue with PRO for €10 instead of €20 for your first month, then €20/month.\n\nWithout a subscription, paid PRO keys will be deactivated tomorrow. Free keys will remain available, but connections may be unreliable or unavailable in some regions due to ongoing internet restrictions.",
+      "buttons": [
+        {
+          "label": "Stay with PRO",
+          "action": "url",
+          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=c510ec38-ac7e-4557-86d7-616fc2630327&telegram_user_id={{telegram_id}}"
+        },
+        {
+          "label": "Close",
+          "action": "call",
+          "target": "close"
+        }
+      ]
+    },
+    {
+      "id": "push_pro_trial_ended",
+      "message": "🐗 Your PRO trial has ended\n\nPaid PRO keys have been deactivated, and PRO tools are no longer available. Your free keys are still there, but current internet restrictions may make connections unreliable or unavailable in some regions.\n\nWant to come back? Your first paid month is €10 instead of €20, then €20/month.\n\nIf PRO wasn't quite your thing, tell us what was missing. Thanks for giving it a try! Stay connected with the Boar and Generator :)",
+      "buttons": [
+        {
+          "label": "Go PRO again",
+          "action": "url",
+          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=c510ec38-ac7e-4557-86d7-616fc2630327&telegram_user_id={{telegram_id}}"
+        },
+        {
+          "label": "Share feedback",
+          "action": "url",
+          "target": "{{support_url}}"
+        },
+        {
+          "label": "Close",
+          "action": "call",
+          "target": "close"
+        }
+      ]
+    },
+    {
+      "id": "push_pro_paid_3d",
+      "message": "⏳ Your paid PRO period ends in three days\n\nRenew your subscription to keep paid keys and PRO features. After your paid period ends, you'll have another week to pay.\n\nIf you don't pay within that week, your paid PRO keys will be deactivated and your brigade will return to Free.",
+      "buttons": [
+        {
+          "label": "Renew PRO",
+          "action": "url",
+          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=c510ec38-ac7e-4557-86d7-616fc2630327&telegram_user_id={{telegram_id}}"
+        },
+        {
+          "label": "Close",
+          "action": "call",
+          "target": "close"
+        }
+      ]
+    },
+    {
+      "id": "push_pro_invoice",
+      "message": "🧾 The Boar's done the maths!\n\nYour PRO invoice for {{period_from}} - {{period_to}}: *{{amount}}*.\n\nThis covers next month's PRO subscription and extra keys for the past billing period ({{keys}}). Extra keys are billed by the day they were active. See the Invoices section in Key Desk for the breakdown.\n\nPay to extend PRO for another month. If the invoice remains unpaid for a week, paid PRO keys will be deactivated and your brigade will return to Free.",
+      "buttons": [
+        {
+          "label": "Pay",
+          "action": "url",
+          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=c510ec38-ac7e-4557-86d7-616fc2630327&telegram_user_id={{telegram_id}}"
+        },
+        {
+          "label": "Close",
+          "action": "call",
+          "target": "close"
+        }
+      ]
+    },
+    {
+      "id": "push_pro_invoice_credit",
+      "message": "🧾 The Boar's done the maths!\n\nYour PRO invoice for {{period_from}} - {{period_to}}: {{total}}. {{credit}} was covered by your VIP balance, amount due: *{{amount}}*. Balance left: {{credit_left}}.\n\nThis covers next month's PRO subscription and extra keys for the past billing period ({{keys}}). Extra keys are billed by the day they were active. See the Invoices section in Key Desk for the breakdown.\n\nPay to extend PRO for another month. If the invoice remains unpaid for a week, paid PRO keys will be deactivated and your brigade will return to Free.",
+      "buttons": [
+        {
+          "label": "Pay",
+          "action": "url",
+          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=c510ec38-ac7e-4557-86d7-616fc2630327&telegram_user_id={{telegram_id}}"
+        },
+        {
+          "label": "Close",
+          "action": "call",
+          "target": "close"
+        }
+      ]
+    },
+    {
+      "id": "push_pro_invoice_covered",
+      "message": "🧾 The Boar's done the maths - nothing to pay!\n\nYour PRO invoice for {{period_from}} - {{period_to}}: {{total}}. It is fully covered by your VIP balance: {{credit}} applied, {{credit_left}} left.\n\nPRO is extended until {{next_until}}. See the Invoices section in Key Desk for the breakdown.",
+      "buttons": [
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        },
+        {
+          "label": "Close",
+          "action": "call",
+          "target": "close"
+        }
+      ]
+    },
+    {
+      "id": "push_pro_expired",
+      "message": "🐗 Your PRO subscription has ended\n\nPaid PRO keys have been deactivated, and PRO tools are no longer available. Your free keys are still there, but connections may be unreliable or unavailable due to current internet restrictions.\n\nReady to get back into business? Come back to PRO whenever you're ready. Stay connected :)",
+      "buttons": [
+        {
+          "label": "Go PRO again",
+          "action": "url",
+          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=c510ec38-ac7e-4557-86d7-616fc2630327&telegram_user_id={{telegram_id}}"
+        },
+        {
+          "label": "Ask a question",
+          "action": "url",
+          "target": "{{support_url}}"
+        },
+        {
+          "label": "Close",
+          "action": "call",
+          "target": "close"
+        }
+      ]
+    },
+    {
+      "id": "pro_key_kind",
+      "message": "🔑 Which key are we creating?\n\n*PRO Basic* - 200 GB per month and 5 countries to choose from. Great for everyday use and getting your first sales rolling.\n\n*PRO Unlim* - 14 countries, unlimited data and the fastest available speeds. No counting gigabytes - go big, Boar style!\n\nYour key will show up in Key Desk a few seconds after you create it.",
+      "buttons": [
+        {
+          "label": "Basic",
+          "action": "goto",
+          "target": "pro_key_basic"
+        },
+        {
+          "label": "Unlim",
+          "action": "goto",
+          "target": "pro_key_unlim"
+        },
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        }
+      ]
+    },
+    {
+      "id": "pro_key_issued",
+      "message": "🐗 Done! Your {{kind}} key is ready in Key Desk.\n\nFind it in the PRO keys section under {{key_name}}. Total active PRO keys: {{active}}.\n\nOpen its details, copy the personal link and send it to your user. You're in business!",
+      "buttons": [
+        {
+          "label": "Open Key Desk",
+          "action": "url",
+          "target": "https://vpn.works"
+        },
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        }
+      ]
+    },
+    {
+      "id": "pro_key_not_paid",
+      "message": "You need an active PRO subscription or trial to create extra PRO keys.\n\nPRO isn't active right now. Subscribe to start creating paid keys again. Need help? Get in touch.",
+      "buttons": [
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        },
+        {
+          "label": "Ask a question",
+          "action": "url",
+          "target": "{{support_url}}"
+        }
+      ]
+    },
+    {
+      "id": "pro_key_rate_limited",
+      "message": "🐗 Even the Boar can't keep up!\n\nYou can create the next key after {{until}}.",
+      "buttons": [
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        }
+      ]
+    },
+    {
+      "id": "pro_key_cap",
+      "message": "Your brigade has reached its PRO key limit.\n\nDuring the trial, you can create 20 extra Basic and 20 Unlim keys. With a paid subscription the limit is 200 Basic and 200 Unlim.\n\nIf you've already paid for PRO and need more keys, contact support.",
+      "buttons": [
+        {
+          "label": "Ask a question",
+          "action": "url",
+          "target": "{{support_url}}"
+        },
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        }
+      ]
+    },
+    {
+      "id": "pro_key_not_owner",
+      "message": "We couldn't find a PRO brigade linked to this account.\n\nAlready have PRO? Tap “Get PRO” and enter your brigade leader name and 6 magic words.",
+      "buttons": [
+        {
+          "label": "Get PRO",
+          "action": "goto",
+          "target": "pro_start"
+        },
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        }
+      ]
+    },
+    {
+      "id": "pro_key_no_billing",
+      "message": "We can't create the key yet: your brigade isn't linked to the billing system.\n\nContact support and we'll help sort it out.",
+      "buttons": [
+        {
+          "label": "Ask a question",
+          "action": "url",
+          "target": "{{support_url}}"
+        },
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        }
+      ]
+    },
+    {
+      "id": "pro_key_failed",
+      "message": "We couldn't create your key (error code {{code}}).\n\nTry again in a minute. If it still doesn't work, contact support and include the error code. We'll look into it.",
+      "buttons": [
+        {
+          "label": "Ask a question",
+          "action": "url",
+          "target": "{{support_url}}"
+        },
+        {
+          "label": "Main menu",
+          "action": "goto",
+          "target": "welcome"
+        }
+      ]
+    }
+  ],
+  "updated_at": "2026-12-19T00:00:00Z"
+}

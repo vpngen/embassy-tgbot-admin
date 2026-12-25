@@ -9,12 +9,12 @@
         {
           "label": "На месяц",
           "action": "url",
-          "target": "https://t.me/tribute/app?startapp=sEtM"
+          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=2fe7f898-5b23-474d-b116-7549476df2b0&telegram_user_id={{telegram_id}}"
         },
         {
           "label": "На год",
           "action": "url",
-          "target": "https://t.me/tribute/app?startapp=sEtO"
+          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=10da5ca0-1527-4c99-80db-44c4aa215966&telegram_user_id={{telegram_id}}"
         },
         {
           "label": "Назад",
@@ -185,6 +185,22 @@
       ]
     },
     {
+      "id": "miniapp_launch",
+      "message": "Хочешь VIP или PRO? Открой приложение — там можно создать новую бригаду или обновить существующую 🚀",
+      "buttons": [
+        {
+          "label": "Открыть VIP / PRO",
+          "action": "web_app",
+          "target": "{{miniapp_url}}"
+        },
+        {
+          "label": "Назад",
+          "action": "goto",
+          "target": "welcome"
+        }
+      ]
+    },
+    {
       "id": "push_vip_discount_last_day",
       "message": "*Последний день скидки на VIP - 70 € вместо 100 € 🚀*\n\nПривет! Ты недавно присоединился(-ась) к Генератору - и попал(а) не в самое спокойное время. Блокировки продолжаются, поэтому часть бесплатных ключей может работать нестабильно.\n\nЕсли хочешь больше защиты для своей бригады, переходи на VIP.\n\n*VIP-бригада на первый год - 70 € вместо 100 €*\n\nВнутри - *безлимитный VIP-ключ*, защита бригады от удаления и *приоритетная помощь во время блокировок*.\n\n*Сегодня последний день скидки. Завтра возвращаем цену 100 €.*\n\nПереходи на VIP и оставайся на связи :)",
       "buttons": [
@@ -201,5 +217,5 @@
       ]
     }
   ],
-  "updated_at": "2026-07-15T15:56:23.095191766Z"
+  "updated_at": "2026-12-17T16:30:00Z"
 }
