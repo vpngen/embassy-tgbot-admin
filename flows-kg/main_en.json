@@ -4,20 +4,20 @@
   "stages": [
     {
       "id": "welcome",
-      "message": "🌐 *VPN Generator Kyrgyzstan*– to stay connected with loved ones even when everything around is being shut down.\n\nIMPORTANT: here you get an entire server. It's a valuable and limited resource, so there are simple rules:\n\n• Start sharing VPN keys within 24 hours.\n• From day 8 after registration, have at least 5 active users.\n\nOr you can get a VIP brigade with higher speed and no waiting.\n\nPress the button below ↓",
+      "message": "🐆 VPN Generator Kyrgyzstan: free internet for everyone.\n\nIMPORTANT: you become an ilbirs and get your own pass — an entire server. It's a valuable and limited resource, so the rules are simple:\n\n• Start handing out trails to your tribe within 24 hours.\n• From day 8, keep at least 5 active snow leopards in your tribe.\n\nOr get Ak Ilbirs — high speed and no waiting.\n\nPress the button below ↓",
       "buttons": [
         {
-          "label": "I want a brigade",
+          "label": "I want a pass",
           "action": "goto",
           "target": "captcha"
         },
         {
-          "label": "Buy VIP brigade",
+          "label": "Become an Ak Ilbirs",
           "action": "goto",
           "target": "vip_quiz"
         },
         {
-          "label": "Restore my brigade",
+          "label": "Restore my pass",
           "action": "goto",
           "target": "restore_start"
         },
@@ -35,7 +35,7 @@
     },
     {
       "id": "FAQ",
-      "message": "Here you’ll find the most common questions about *brigades and VIP brigades*. And don’t worry - detailed instructions and support are also available to you (and after upgrading to VIP, you’ll also get VIP support 🙂)\n\n1. What’s the difference between free brigades and VIP?\n2. How do I purchase and connect a VIP brigade?\n3. How do I add a user to a brigade?\n4. What is a VIP key and how is it different from a regular one?\n5. Is it safe to use a brigade?",
+      "message": "Here are the most common questions about passes and Ak Ilbirs. And don't worry: detailed instructions and support are always available (and with Ak Ilbirs, priority support too :))\n\n1. What's the difference between a free pass and Ak Ilbirs?\n2. How do I pay for and connect Ak Ilbirs?\n3. How do I add someone to my tribe?\n4. What is a White Trail and how is it different from a regular trail?\n5. Is it safe to use a pass?",
       "buttons": [
         {
           "label": "1",
@@ -71,20 +71,20 @@
     },
     {
       "id": "quiz",
-      "message": "Great that you decided to become a VPN brigadier and share access to the free internet!\n\nPlease send any picture to this chat: we need to make sure you're a real person, not a troll from under the bridge.\n\nOn the next step you'll get a VPN brigade. More details in the manual: https://bit.ly/VPNgenManual",
+      "message": "Great that you've decided to become an ilbirs and lead your people into the free internet!\n\nSend any picture to this chat: we need to make sure you're a living ilbirs, not a stuffed one in a museum.\n\nOn the next step you'll get your pass. More details in the guide: https://bit.ly/VPNgenManual",
       "input": "photo",
       "on_success": "wait_approval",
       "buttons": []
     },
     {
       "id": "wait_approval",
-      "message": "Wow, what a picture! Our whole team is looking at it and will answer you soon.",
+      "message": "Wow, great catch! We're looking at your picture and will reply soon.",
       "action": "submit_receipt",
       "buttons": []
     },
     {
       "id": "restore_start",
-      "message": "This is where brigades get restored. We can *restore your brigade* if you've lost your config and need to regain control.\n\nOr\n\nWe can issue you a *new brigade* if we deleted your old one for violating the terms of use. A new brigade means you'll have to re-distribute configs to your users.\n\nIn both cases you _must know the brigadier name and six magic words_. Shall we go?",
+      "message": "This is where passes are restored. We'll give you back your pass if your personal trail is lost and you need to take control again.\n\nOr\n\nWe'll create a new pass for you if we deleted your old one for violating the terms of use. A new pass means you'll have to hand out trails to your snow leopards all over again.\n\nIn both cases you must know your ilbirs name and the six words of your charm. Shall we go?",
       "buttons": [
         {
           "label": "Start",
@@ -92,7 +92,7 @@
           "target": "restore_name"
         },
         {
-          "label": "I want a VIP brigade",
+          "label": "I want Ak Ilbirs",
           "action": "goto",
           "target": "welcome"
         },
@@ -102,7 +102,7 @@
           "target": "{{support_url}}"
         },
         {
-          "label": "Go back",
+          "label": "Back",
           "action": "goto",
           "target": "welcome"
         }
@@ -110,15 +110,15 @@
     },
     {
       "id": "restore_name",
-      "message": "To restore your config, please type the brigadier name. That is, an adjective and a laureate's surname, for example \"Веселый Эйнштейн\" or \"Потрясающая Кюри\".",
+      "message": "To restore access to your pass, type your ilbirs name — an adjective and a Nobel laureate's surname, for example “Веселый Эйнштейн” or “Потрясающая Кюри”.",
       "buttons": [
         {
-          "label": "I want a VIP brigade",
+          "label": "I want Ak Ilbirs",
           "action": "goto",
           "target": "welcome"
         },
         {
-          "label": "Go back",
+          "label": "Back",
           "action": "goto",
           "target": "restore_start"
         }
@@ -129,10 +129,10 @@
     },
     {
       "id": "restore_name_fail",
-      "message": "That doesn't look like a name, please try again. Be careful — you need to enter an adjective and a laureate's surname, for example \"Веселый Эйнштейн\" or \"Потрясающая Кюри\".\n\nYou can start from scratch. But there's a catch: right now we can't issue a new regular brigade — resources are exhausted.\nBut you can get a VIP brigade right away 😎. It's yours - no limits, no waiting, no deletions.",
+      "message": "That doesn't look like a name, please try again. Be careful: you need to enter an adjective and a Nobel laureate's surname, for example “Веселый Эйнштейн” or “Потрясающая Кюри”.\n\nYou can start from scratch. But there's a catch: right now we can't create a new free pass — resources have run out.\nBut you can get Ak Ilbirs right away 😎. It's yours — no limits, no waiting, no disappearing.",
       "buttons": [
         {
-          "label": "I want a VIP brigade",
+          "label": "I want Ak Ilbirs",
           "action": "goto",
           "target": "welcome"
         },
@@ -145,7 +145,7 @@
     },
     {
       "id": "restore_words",
-      "message": "Great, now please tell us your 6 magic words.",
+      "message": "Great, now please type the 6 words of your charm.",
       "buttons": [
         {
           "label": "Try again",
@@ -153,12 +153,12 @@
           "target": "restore_name"
         },
         {
-          "label": "I want a VIP brigade",
+          "label": "I want Ak Ilbirs",
           "action": "goto",
           "target": "welcome"
         },
         {
-          "label": "Go back",
+          "label": "Back",
           "action": "goto",
           "target": "welcome"
         }
@@ -170,7 +170,7 @@
     },
     {
       "id": "restore_words_fail",
-      "message": "Open sesame didn't work — something's wrong with the name or the words. Be careful — the name consists of an adjective and a laureate's surname, for example \"Веселый Эйнштейн\" or \"Потрясающая Кюри\". And the six words must be in exactly the same order we gave them to you!\n\nIf you don't remember the name and/or magic words - maybe it's time to start fresh. \nBut you can get a VIP brigade right away 😎. It's yours - no limits, no waiting, no deletions.",
+      "message": "The tracks don't match — something's wrong with the name or the words of your charm. Be careful: the name is an adjective and a Nobel laureate's surname, for example “Веселый Эйнштейн” or “Потрясающая Кюри”. And the six words must be in exactly the same order we gave them to you!\n\nIf you don't remember the name and/or the words of your charm — maybe it's time to start fresh.\nYou can also get Ak Ilbirs right away 😎. It's yours — no limits, no waiting, no disappearing.",
       "buttons": [
         {
           "label": "Try again",
@@ -178,7 +178,7 @@
           "target": "restore_name"
         },
         {
-          "label": "I want a VIP brigade",
+          "label": "I want Ak Ilbirs",
           "action": "goto",
           "target": "welcome"
         },
@@ -191,18 +191,18 @@
     },
     {
       "id": "restore_grant",
-      "message": "We recognized you — here's your config!",
+      "message": "We recognized you — here's your personal trail!",
       "action": "send_restore_config",
       "buttons": []
     },
     {
       "id": "conversation_finished",
-      "message": "Our pleasant conversation has ended.\n\nIf you've forgotten your name and 6 important words, even our support team won't be able to help. This is a condition of our security.\n\nIf you're sure you did everything right — please contact [support]({{support_url}}).",
+      "message": "Conversation ended.\n\nIf you've forgotten your name and the 6 words of your charm, even our support team won't be able to help. This is a condition of our security.\n\nIf you're sure you did everything right — please contact [support]({{support_url}}).",
       "buttons": []
     },
     {
       "id": "vip_welcome",
-      "message": "Your VIP status is activated! Await instructions to access your VIP brigade.",
+      "message": "Your Ak Ilbirs status is activated! Wait for instructions on how to reach your Ak Ilbirs pass.",
       "buttons": []
     },
     {
@@ -217,12 +217,12 @@
     },
     {
       "id": "warn_wait_approval",
-      "message": "Please wait while our team reviews your picture. It may take some time. If you have any questions — please contact [support]({{support_url}}).",
+      "message": "Please wait while we finish looking at your picture. It may take some time. Any questions — contact [support]({{support_url}}).",
       "buttons": []
     },
     {
       "id": "send_for_attestation",
-      "message": "Wow, what a picture! Our whole team is looking at it and will answer you soon.",
+      "message": "Wow, great catch! We're looking at your picture and will reply soon.",
       "buttons": []
     },
     {
@@ -232,7 +232,7 @@
     },
     {
       "id": "repeat_conversation_finished",
-      "message": "We can't repeat the issued data because we don't store it. If you still have the brigadier name and 6 magic words — you can restore your configuration through [support]({{support_url}}).\n\nIf both the configuration and recovery words are lost, we're afraid we can't help.",
+      "message": "We can't repeat the issued data because we don't store it. If you still have your ilbirs name and the 6 words of your charm — you can get back access to your pass through [support]({{support_url}}).\n\nIf both your personal trail and the words of your charm are lost — we're afraid we can't help.",
       "buttons": []
     },
     {
@@ -252,15 +252,15 @@
     },
     {
       "id": "question_3",
-      "message": "3. *How do I add a user to a brigade?*\n\nAfter registering a brigade, you’ll receive a connection key and a link to the key vault - a page where you can create VPN access for friends and family.\n\nThe key vault opens only when you access it while connected to VPN using your “brigadier” key. The page is not accessible from the regular internet - which makes it extremely difficult to block.\n\nAfter that, everything is simple:\n\nPress “Add user” → a new key appears → send it to the person.\n\nThat’s it - the user can now connect to the brigade 🙂\n\nAnd don’t worry - after registration, both you and your users will get detailed instructions. It’s really pretty simple.",
+      "message": "3. How do I add someone to my tribe?\n\nOnce your pass is created, you'll get a personal trail to connect with and a link to the pass, where trails for friends and family are created.\n\nThe pass only opens when you visit its page while connected to the VPN with your personal trail. The page can't be reached from the “big internet”, so it can't be blocked — the Hunter can't see it.\n\nAfter that it's simple: press “Add” → a trail appears → send it to the person. They'll connect to your pass and become a snow leopard in your tribe.\n\nAnd don't worry: once your pass is created, you and your snow leopards will get detailed instructions — it really is simple!",
       "buttons": [
         {
-          "label": "← Go back",
+          "label": "← Back",
           "action": "goto",
           "target": "FAQ"
         },
         {
-          "label": "Main Menu",
+          "label": "Main menu",
           "action": "goto",
           "target": "welcome"
         }
@@ -268,15 +268,15 @@
     },
     {
       "id": "question_1",
-      "message": "1. *What’s the difference between free brigades and VIP?*\n\nFree brigades are *not always available* - sorry, fighting censorship is hard, and resources are not unlimited. We try to maintain comfortable speeds, but the free version has speed limits. There’s also one important rule: during the first week, you need to gather *at least 5 active users. Didn’t make it - the brigade gets deleted*. Those are the project rules.\n\nA VIP brigade gives you *protection from deletion, more stable speeds, a VIP key with no speed or traffic limits, and priority support*. And of course, you’ll also get a fancy luxury key vault design - you’re VIP after all :) ",
+      "message": "1. What's the difference between a free pass and Ak Ilbirs?\n\nFree passes aren't always open — escaping the Hunter isn't easy, and resources aren't unlimited. We try to keep the speed comfortable, but in the free version it's limited. And there's one important rule: during the first week you need to gather at least 5 active snow leopards in your tribe. Didn't make it — snow closes the pass. Those are the project rules.\n\nAk Ilbirs protects your pass from disappearing and gives you more stable speed, priority support and a White Trail — a personal connection with no speed or traffic limits.",
       "buttons": [
         {
-          "label": "← Go back ",
+          "label": "← Back",
           "action": "goto",
           "target": "FAQ"
         },
         {
-          "label": "Main Menu",
+          "label": "Main menu",
           "action": "goto",
           "target": "welcome"
         }
@@ -284,15 +284,15 @@
     },
     {
       "id": "question_2",
-      "message": "2. *How do I purchase and connect a VIP brigade?*\n\nTo purchase, simply choose the subscription period - monthly or yearly - and press \"Buy”.\n\nNext, you’ll need to activate the brigade on a special page - it only takes one click. Just connect using the issued key and open the link that appears after the brigade is created.\n\nDone! Now you can start connecting users 🙂\n\nIf you have any questions - there will be instructions inside the bot, and you can always contact support.",
+      "message": "2. How do I pay for and connect Ak Ilbirs?\n\nChoose a period — monthly or yearly — and press “Buy”.\n\nNext, activate the pass on a special page — it takes one click. Connect with your personal trail and open the link that appears once the pass is created.\n\nDone! You can lead your people now :)\n\nIf you have any questions — there will be instructions in the bot, and you can always contact support.",
       "buttons": [
         {
-          "label": "← Go back",
+          "label": "← Back",
           "action": "goto",
           "target": "FAQ"
         },
         {
-          "label": "Main Menu",
+          "label": "Main menu",
           "action": "goto",
           "target": "welcome"
         }
@@ -300,15 +300,15 @@
     },
     {
       "id": "question_4",
-      "message": "4. *What is a VIP key and how is it different from a regular one?*\n\nA VIP key gives you access with *no speed or traffic limits*. It’s perfect for calls, 4K video, work, streaming, and stable everyday use.\n\nWhen purchasing a VIP brigade, you automatically receive one VIP key. Additional VIP keys can also be purchased later - for friends, family, or other users.\n\nRegular keys work with limits: up to 10 Mbps speed and 100 GB of traffic per month. This is usually enough for messaging, YouTube, and access to most websites.",
+      "message": "4. What is a White Trail and how is it different from a regular trail?\n\nA White Trail is access with no speed or traffic limits. It's great for calls, 4K video, work and a stable connection every day.\n\nWith Ak Ilbirs you get one White Trail right away. You can buy more if needed — for friends and family.\n\nRegular trails come with limits: up to 10 Mbps and 100 GB of traffic per month. That's enough for messaging, YouTube and most websites.",
       "buttons": [
         {
-          "label": "← Go back",
+          "label": "← Back",
           "action": "goto",
           "target": "FAQ"
         },
         {
-          "label": "Main Menu",
+          "label": "Main menu",
           "action": "goto",
           "target": "welcome"
         }
@@ -316,15 +316,15 @@
     },
     {
       "id": "question_5",
-      "message": "5. *Is it safe to use a brigade?*\n\nYes - brigades are designed with security in mind. Each brigade has its own unique IP address - this helps bypass blocks more reliably and reduces the risk of restrictions.\n\nThe page used to create user keys is *additionally protected*: it can only be opened through the issued VPN key.\n\nAfter registering a brigade, you’ll also receive a 6-word recovery phrase. It can be used to restore access if you ever lose it - without requiring any personal data.",
+      "message": "5. Is it safe to use a pass?\n\nYes, it's safe. Each pass has its own unique IP address — this helps get around blocks more reliably and lowers the risk of restrictions.\n\nThe pass, where trails are created, is additionally protected: it can only be opened with your personal trail.\n\nOnce your pass is created, you'll get a charm — a protective phrase of 6 words. You'll need it if you ever lose access: this way we can help you without asking for any personal data.",
       "buttons": [
         {
-          "label": "← Go back",
+          "label": "← Back",
           "action": "goto",
           "target": "FAQ"
         },
         {
-          "label": "Main Menu",
+          "label": "Main menu",
           "action": "goto",
           "target": "welcome"
         }
