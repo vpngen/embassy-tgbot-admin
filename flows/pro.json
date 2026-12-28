@@ -400,7 +400,7 @@
     },
     {
       "id": "push_pro_card_gift",
-      "message": "Привет! Время подарков - как раз к Рождеству 🎄\n\nСпасибо, что был с нами на встрече VPN-волонтеров! А вот и обещанный подарок - Generator Card, она же Кабанчик Пэй.\n\nЭто виртуальная карта VISA для оплаты зарубежных сервисов, подписок и покупок в путешествиях. Дружит с Apple Pay и Google Pay.\n\nИ небольшой спойлер: Кабанчик Пэй - одна из плюшек нашего будущего PRO :)\n\nЕсли появятся вопросы по карте, пиши в бот VIP-поддержки: @vg\\_vip\\_bot.\n\nСохрани это сообщение: ссылка одноразовая и выдана только тебе.\n\nС наступающим Рождеством! Остаемся на связи :)",
+      "message": "🐗 *Кабанчик принес твой подарок!*\n\nСпасибо, что тестируешь Генератор, делишься обратной связью и помогаешь нам делать продукты лучше :)\n\nЛови свою Generator Card - виртуальную карту VISA для оплаты зарубежных сервисов, подписок и покупок. Карта дружит с Apple Pay и Google Pay.\n\n*Как забрать подарок?*\nПросто нажми на кнопку ниже!\n\nЕсли возникнут вопросы по карте, пиши в нашу VIP-поддержку: @vg\\_vip\\_bot.\n\nКабанчик ценит тебя. И мы тоже :)\n\n*С наступающим! Остаемся на связи!*",
       "buttons": [
         {
           "label": "Забрать Generator Card",
@@ -454,7 +454,7 @@
         {
           "label": "Взять PRO-подписку",
           "action": "url",
-          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=c510ec38-ac7e-4557-86d7-616fc2630327&telegram_user_id={{telegram_id}}"
+          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=8b1482a7-2999-4617-b293-02f73a7d9913&telegram_user_id={{telegram_id}}&one_time=true"
         },
         {
           "label": "Закрыть",
@@ -486,7 +486,7 @@
         {
           "label": "Продолжить с PRO",
           "action": "url",
-          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=c510ec38-ac7e-4557-86d7-616fc2630327&telegram_user_id={{telegram_id}}"
+          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=8b1482a7-2999-4617-b293-02f73a7d9913&telegram_user_id={{telegram_id}}&one_time=true"
         },
         {
           "label": "Закрыть",
@@ -502,7 +502,7 @@
         {
           "label": "Остаться с PRO",
           "action": "url",
-          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=c510ec38-ac7e-4557-86d7-616fc2630327&telegram_user_id={{telegram_id}}"
+          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=8b1482a7-2999-4617-b293-02f73a7d9913&telegram_user_id={{telegram_id}}&one_time=true"
         },
         {
           "label": "Закрыть",
@@ -518,7 +518,7 @@
         {
           "label": "Снова стать PRO",
           "action": "url",
-          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=c510ec38-ac7e-4557-86d7-616fc2630327&telegram_user_id={{telegram_id}}"
+          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=8b1482a7-2999-4617-b293-02f73a7d9913&telegram_user_id={{telegram_id}}&one_time=true"
         },
         {
           "label": "Написать фидбек",
@@ -539,7 +539,7 @@
         {
           "label": "Продлить PRO",
           "action": "url",
-          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=c510ec38-ac7e-4557-86d7-616fc2630327&telegram_user_id={{telegram_id}}"
+          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=c510ec38-ac7e-4557-86d7-616fc2630327&telegram_user_id={{telegram_id}}&one_time=true"
         },
         {
           "label": "Закрыть",
@@ -555,7 +555,7 @@
         {
           "label": "Оплатить",
           "action": "url",
-          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=c510ec38-ac7e-4557-86d7-616fc2630327&telegram_user_id={{telegram_id}}"
+          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=c510ec38-ac7e-4557-86d7-616fc2630327&telegram_user_id={{telegram_id}}&one_time=true"
         },
         {
           "label": "Закрыть",
@@ -571,7 +571,7 @@
         {
           "label": "Оплатить",
           "action": "url",
-          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=c510ec38-ac7e-4557-86d7-616fc2630327&telegram_user_id={{telegram_id}}"
+          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=c510ec38-ac7e-4557-86d7-616fc2630327&telegram_user_id={{telegram_id}}&one_time=true"
         },
         {
           "label": "Закрыть",
@@ -603,7 +603,7 @@
         {
           "label": "Снова стать PRO",
           "action": "url",
-          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=c510ec38-ac7e-4557-86d7-616fc2630327&telegram_user_id={{telegram_id}}"
+          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=c510ec38-ac7e-4557-86d7-616fc2630327&telegram_user_id={{telegram_id}}&one_time=true"
         },
         {
           "label": "Задать вопрос",
@@ -742,6 +742,22 @@
           "label": "Главное меню",
           "action": "goto",
           "target": "welcome"
+        }
+      ]
+    },
+    {
+      "id": "push_pro_launch",
+      "message": "🐗 *PRO для бригадиров открыт!*\n\nТеперь свою бригаду можно перевести в PRO: платные PRO-ключи Basic и Unlim для твоих людей, три ключа Unlim уже включены, отдельные PRO-серверы, аналитика и счета прямо в ключнице.\n\nПервые 14 дней - бесплатно и без карты. Дальше - €10 за первый месяц и €20 в месяц потом, если решишь остаться. Если у тебя VIP, первый месяц PRO за наш счёт.\n\nНажми кнопку, назови бригаду и шесть слов - PRO включится в течение суток.",
+      "buttons": [
+        {
+          "label": "Подключить PRO",
+          "action": "url",
+          "target": "https://t.me/vpngeneratorbot?start=getpro"
+        },
+        {
+          "label": "Не сейчас",
+          "action": "call",
+          "target": "close"
         }
       ]
     }

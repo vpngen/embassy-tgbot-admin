@@ -400,7 +400,7 @@
     },
     {
       "id": "push_pro_card_gift",
-      "message": "Hi! Gift time - just in time for Christmas 🎄\n\nThank you for being with us at the VPN volunteers meetup! Here is the promised gift - Generator Card, also known as Kabanchik Pay.\n\nIt is a virtual VISA card for paying for foreign services, subscriptions and purchases on your travels. Works with Apple Pay and Google Pay.\n\nA small spoiler: Kabanchik Pay is one of the perks of our upcoming PRO :)\n\nQuestions about the card? Write to the VIP support bot: @vg\\_vip\\_bot.\n\nKeep this message: the link is single-use and issued to you alone.\n\nMerry Christmas! Stay in touch :)",
+      "message": "🐗 *Kabanchik has brought your gift!*\n\nThank you for testing the Generator, sharing your feedback and helping us make our products better :)\n\nHere is your Generator Card - a virtual VISA card for paying for foreign services, subscriptions and purchases. The card works with Apple Pay and Google Pay.\n\n*How do I get the gift?*\nJust press the button below!\n\nIf you have any questions about the card, write to our VIP support: @vg\\_vip\\_bot.\n\nKabanchik appreciates you. So do we :)\n\n*Happy New Year! Stay in touch!*",
       "buttons": [
         {
           "label": "Get the Generator Card",
@@ -454,7 +454,7 @@
         {
           "label": "Go PRO",
           "action": "url",
-          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=c510ec38-ac7e-4557-86d7-616fc2630327&telegram_user_id={{telegram_id}}"
+          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=8b1482a7-2999-4617-b293-02f73a7d9913&telegram_user_id={{telegram_id}}&one_time=true"
         },
         {
           "label": "Close",
@@ -486,7 +486,7 @@
         {
           "label": "Continue with PRO",
           "action": "url",
-          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=c510ec38-ac7e-4557-86d7-616fc2630327&telegram_user_id={{telegram_id}}"
+          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=8b1482a7-2999-4617-b293-02f73a7d9913&telegram_user_id={{telegram_id}}&one_time=true"
         },
         {
           "label": "Close",
@@ -502,7 +502,7 @@
         {
           "label": "Stay with PRO",
           "action": "url",
-          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=c510ec38-ac7e-4557-86d7-616fc2630327&telegram_user_id={{telegram_id}}"
+          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=8b1482a7-2999-4617-b293-02f73a7d9913&telegram_user_id={{telegram_id}}&one_time=true"
         },
         {
           "label": "Close",
@@ -518,7 +518,7 @@
         {
           "label": "Go PRO again",
           "action": "url",
-          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=c510ec38-ac7e-4557-86d7-616fc2630327&telegram_user_id={{telegram_id}}"
+          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=8b1482a7-2999-4617-b293-02f73a7d9913&telegram_user_id={{telegram_id}}&one_time=true"
         },
         {
           "label": "Share feedback",
@@ -539,7 +539,7 @@
         {
           "label": "Renew PRO",
           "action": "url",
-          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=c510ec38-ac7e-4557-86d7-616fc2630327&telegram_user_id={{telegram_id}}"
+          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=c510ec38-ac7e-4557-86d7-616fc2630327&telegram_user_id={{telegram_id}}&one_time=true"
         },
         {
           "label": "Close",
@@ -555,7 +555,7 @@
         {
           "label": "Pay",
           "action": "url",
-          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=c510ec38-ac7e-4557-86d7-616fc2630327&telegram_user_id={{telegram_id}}"
+          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=c510ec38-ac7e-4557-86d7-616fc2630327&telegram_user_id={{telegram_id}}&one_time=true"
         },
         {
           "label": "Close",
@@ -571,7 +571,7 @@
         {
           "label": "Pay",
           "action": "url",
-          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=c510ec38-ac7e-4557-86d7-616fc2630327&telegram_user_id={{telegram_id}}"
+          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=c510ec38-ac7e-4557-86d7-616fc2630327&telegram_user_id={{telegram_id}}&one_time=true"
         },
         {
           "label": "Close",
@@ -603,7 +603,7 @@
         {
           "label": "Go PRO again",
           "action": "url",
-          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=c510ec38-ac7e-4557-86d7-616fc2630327&telegram_user_id={{telegram_id}}"
+          "target": "https://ibhx2fogr3jqe66mo3twrzmlbm0cojqs.lambda-url.us-east-1.on.aws/?digital_product_id=c510ec38-ac7e-4557-86d7-616fc2630327&telegram_user_id={{telegram_id}}&one_time=true"
         },
         {
           "label": "Ask a question",
@@ -742,6 +742,22 @@
           "label": "Main menu",
           "action": "goto",
           "target": "welcome"
+        }
+      ]
+    },
+    {
+      "id": "push_pro_launch",
+      "message": "🐗 *PRO for brigadiers is open!*\n\nYou can now switch your brigade to PRO: paid Basic and Unlim PRO keys for your people, three Unlim keys already included, separate PRO servers, analytics and invoices right in the keydesk.\n\nThe first 14 days are free, no card needed. Then €10 for the first month and €20 a month after that, if you decide to stay. If you are a VIP, your first PRO month is on us.\n\nPress the button, name your brigade and the six words - PRO switches on within a day.",
+      "buttons": [
+        {
+          "label": "Get PRO",
+          "action": "url",
+          "target": "https://t.me/vpngeneratorbot?start=getpro"
+        },
+        {
+          "label": "Not now",
+          "action": "call",
+          "target": "close"
         }
       ]
     }

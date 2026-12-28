@@ -17,6 +17,11 @@
           "target": "vip_quiz"
         },
         {
+          "label": "Подключить PRO",
+          "action": "goto",
+          "target": "pro_start"
+        },
+        {
           "label": "VIP / PRO 🚀",
           "action": "goto",
           "target": "miniapp_launch"
